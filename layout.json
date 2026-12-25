@@ -3,6 +3,38 @@
   "name": "christmas",
   "until": "2027-01-06"
  },
+ "themes": [
+  {
+   "name": "fireworks",
+   "from": "12-31",
+   "to": "01-01"
+  },
+  {
+   "name": "christmas",
+   "from": "12-01",
+   "to": "01-06"
+  },
+  {
+   "name": "valentines",
+   "from": "02-10",
+   "to": "02-14"
+  },
+  {
+   "name": "easter",
+   "from": "2027-03-26",
+   "to": "2027-03-29"
+  },
+  {
+   "name": "halloween",
+   "from": "10-24",
+   "to": "10-31"
+  },
+  {
+   "name": "fireworks",
+   "from": "11-03",
+   "to": "11-05"
+  }
+ ],
  "rows": [
   {
    "title": "Subscriptions",
@@ -165,8 +197,8 @@
   }
  ],
  "app": {
-  "code": 5,
-  "name": "1.4",
-  "sha256": "04bb63c47be8e76f2ff4b9a262559602f0d23aa5f2fdcfcbd14687120ed40664"
+  "code": 6,
+  "name": "1.5",
+  "sha256": "63a1400eb02125fcb6af8d7f0e0ada4db50db4b113f30e6f5ff0aaa09e217ac4"
  }
 }
