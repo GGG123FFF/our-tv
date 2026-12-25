@@ -1,4 +1,8 @@
 {
+ "theme": {
+  "name": "christmas",
+  "until": "2027-01-06"
+ },
  "rows": [
   {
    "title": "Subscriptions",
@@ -161,8 +165,8 @@
   }
  ],
  "app": {
-  "code": 2,
-  "name": "1.1",
-  "sha256": "7db5cf32f0816df531029d7b0f24979f917b8a443f0c83ee5d5bc81315dc7c84"
+  "code": 3,
+  "name": "1.2",
+  "sha256": "506d904b41d8cb7dcea2272a632d2a53b768b75c6f61ddf7a06366f25edfc04a"
  }
 }
