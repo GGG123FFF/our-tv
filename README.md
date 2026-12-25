@@ -1,0 +1,6 @@
+# Our TV
+
+Home screen layout and app updates for a Fire TV.
+
+- `layout.json`: the rows and apps shown. The TV reads this each time Our TV opens.
+- `launcher.apk`: the current version of the app.

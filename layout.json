@@ -1,0 +1,168 @@
+{
+ "rows": [
+  {
+   "title": "Subscriptions",
+   "apps": [
+    {
+     "name": "Prime Video",
+     "note": "Prime Video",
+     "colour": "#2A5C82",
+     "match": [
+      "prime video",
+      "amazon prime video"
+     ]
+    },
+    {
+     "name": "Netflix",
+     "note": "Netflix",
+     "colour": "#7D2430",
+     "match": [
+      "netflix"
+     ]
+    },
+    {
+     "name": "Disney+",
+     "note": "Disney+",
+     "colour": "#26396B",
+     "match": [
+      "disney+",
+      "disney plus"
+     ]
+    },
+    {
+     "name": "Crunchyroll",
+     "note": "Crunchyroll",
+     "colour": "#9A5A22",
+     "match": [
+      "crunchyroll"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Free films and TV",
+   "apps": [
+    {
+     "name": "Tubi",
+     "note": "Free films",
+     "colour": "#5B3A8C",
+     "match": [
+      "tubi"
+     ]
+    },
+    {
+     "name": "Pluto TV",
+     "note": "Film channels",
+     "colour": "#2C4A8A",
+     "match": [
+      "pluto tv",
+      "pluto"
+     ]
+    },
+    {
+     "name": "Rakuten TV",
+     "note": "Free films",
+     "colour": "#8C2F39",
+     "match": [
+      "rakuten tv"
+     ]
+    },
+    {
+     "name": "Plex",
+     "note": "Free films",
+     "colour": "#8A6420",
+     "match": [
+      "plex"
+     ]
+    },
+    {
+     "name": "Channel 4",
+     "note": "Films and TV",
+     "colour": "#2F6B4F",
+     "match": [
+      "channel 4",
+      "all 4"
+     ]
+    },
+    {
+     "name": "ITVX",
+     "note": "Films and TV",
+     "colour": "#35617A",
+     "match": [
+      "itvx",
+      "itv hub"
+     ]
+    },
+    {
+     "name": "BBC iPlayer",
+     "note": "Needs a TV licence",
+     "colour": "#7A2E5D",
+     "match": [
+      "bbc iplayer"
+     ]
+    },
+    {
+     "name": "5",
+     "note": "Films and TV",
+     "colour": "#4A5560",
+     "match": [
+      "5",
+      "my5",
+      "channel 5"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Anime",
+   "apps": [
+    {
+     "name": "Crunchyroll",
+     "note": "Subscribed",
+     "colour": "#9A5A22",
+     "match": [
+      "crunchyroll"
+     ]
+    },
+    {
+     "name": "RetroCrush",
+     "note": "Classic anime",
+     "colour": "#9A3B63",
+     "match": [
+      "retrocrush"
+     ]
+    },
+    {
+     "name": "Tubi",
+     "note": "Look in Anime",
+     "colour": "#5B3A8C",
+     "match": [
+      "tubi"
+     ]
+    },
+    {
+     "name": "Pluto TV",
+     "note": "Anime channels",
+     "colour": "#2C4A8A",
+     "match": [
+      "pluto tv",
+      "pluto"
+     ]
+    },
+    {
+     "name": "YouTube",
+     "note": "Free anime",
+     "colour": "#8C2F39",
+     "match": [
+      "youtube"
+     ]
+    }
+   ]
+  }
+ ],
+ "app": {
+  "code": 2,
+  "name": "1.1",
+  "sha256": "7db5cf32f0816df531029d7b0f24979f917b8a443f0c83ee5d5bc81315dc7c84"
+ }
+}
