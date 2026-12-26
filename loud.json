@@ -848,6 +848,146 @@
      "id": "_lK4cX5xGiQ",
      "artist": "Tenacious D",
      "title": "Tribute"
+    },
+    {
+     "id": "7pE8ReA5cn4",
+     "artist": "Sum 41",
+     "title": "The Hell Song"
+    },
+    {
+     "id": "By7ctqcWxyM",
+     "artist": "Sum 41",
+     "title": "Pieces"
+    },
+    {
+     "id": "-rdmG0k8S8k",
+     "artist": "Papa Roach",
+     "title": "Getting Away With Murder"
+    },
+    {
+     "id": "eHbNU9WuVgw",
+     "artist": "Papa Roach",
+     "title": "Scars"
+    },
+    {
+     "id": "VAWjsVoDpm0",
+     "artist": "Korn",
+     "title": "Got The Life"
+    },
+    {
+     "id": "pr3x7tS__dE",
+     "artist": "Korn",
+     "title": "Here To Stay"
+    },
+    {
+     "id": "VRPxao3e_jY",
+     "artist": "Korn",
+     "title": "Right Now"
+    },
+    {
+     "id": "Dn8vzTsnPps",
+     "artist": "Limp Bizkit",
+     "title": "My Way"
+    },
+    {
+     "id": "YfjTZLxekig",
+     "artist": "Saliva",
+     "title": "Click Click Boom"
+    },
+    {
+     "id": "t5ZtotlZ0ug",
+     "artist": "Ash",
+     "title": "Burn Baby Burn"
+    },
+    {
+     "id": "SzBJQnD7TRM",
+     "artist": "Stereophonics",
+     "title": "Dakota"
+    },
+    {
+     "id": "OMaycNcPsHI",
+     "artist": "Placebo",
+     "title": "Every You Every Me"
+    },
+    {
+     "id": "ypr18UmxOas",
+     "artist": "Garbage",
+     "title": "I Think I'm Paranoid"
+    },
+    {
+     "id": "aUUSz54G6jc",
+     "artist": "HIM",
+     "title": "Wings of a Butterfly"
+    },
+    {
+     "id": "aJXRFcyWgdk",
+     "artist": "The Used",
+     "title": "The Taste Of Ink"
+    },
+    {
+     "id": "CMJUy_HN-00",
+     "artist": "Sugarcult",
+     "title": "Bouncing Off The Walls"
+    },
+    {
+     "id": "uAmINmjpQxw",
+     "artist": "American Hi-Fi",
+     "title": "Flavor Of The Weak"
+    },
+    {
+     "id": "GVcY--XzeIc",
+     "artist": "Disturbed",
+     "title": "Stupify"
+    },
+    {
+     "id": "DWSlOCEzRGo",
+     "artist": "Disturbed",
+     "title": "Prayer"
+    },
+    {
+     "id": "gpyRI1j9t6c",
+     "artist": "Chevelle",
+     "title": "Send the Pain Below"
+    },
+    {
+     "id": "trinU3VD1Zo",
+     "artist": "Chevelle",
+     "title": "The Red"
+    },
+    {
+     "id": "wEERFBI9eCg",
+     "artist": "Nightwish",
+     "title": "Wish I Had An Angel"
+    },
+    {
+     "id": "oqdZpxkzNvc",
+     "artist": "Lamb Of God",
+     "title": "Redneck"
+    },
+    {
+     "id": "d0dD59FYxJ4",
+     "artist": "Trivium",
+     "title": "Pull Harder On The Strings Of Your Martyr"
+    },
+    {
+     "id": "9JhsUFuqbCM",
+     "artist": "Velvet Revolver",
+     "title": "Fall To Pieces"
+    },
+    {
+     "id": "BKz2U4fvA4U",
+     "artist": "Velvet Revolver",
+     "title": "Slither"
+    },
+    {
+     "id": "p-qfzH0vnOs",
+     "artist": "Goldfinger",
+     "title": "99 Red Balloons"
+    },
+    {
+     "id": "uhqRMzoyV4g",
+     "artist": "Mudvayne",
+     "title": "Not Falling"
     }
    ]
   },
@@ -1018,6 +1158,21 @@
      "id": "1M4ADcMn3dA",
      "artist": "Rammstein",
      "title": "Keine Lust"
+    },
+    {
+     "id": "wEERFBI9eCg",
+     "artist": "Nightwish",
+     "title": "Wish I Had An Angel"
+    },
+    {
+     "id": "oqdZpxkzNvc",
+     "artist": "Lamb Of God",
+     "title": "Redneck"
+    },
+    {
+     "id": "d0dD59FYxJ4",
+     "artist": "Trivium",
+     "title": "Pull Harder On The Strings Of Your Martyr"
     }
    ]
   },
@@ -1243,6 +1398,56 @@
      "id": "PJGpsL_XYQI",
      "artist": "Evanescence",
      "title": "Lithium"
+    },
+    {
+     "id": "-rdmG0k8S8k",
+     "artist": "Papa Roach",
+     "title": "Getting Away With Murder"
+    },
+    {
+     "id": "eHbNU9WuVgw",
+     "artist": "Papa Roach",
+     "title": "Scars"
+    },
+    {
+     "id": "VAWjsVoDpm0",
+     "artist": "Korn",
+     "title": "Got The Life"
+    },
+    {
+     "id": "pr3x7tS__dE",
+     "artist": "Korn",
+     "title": "Here To Stay"
+    },
+    {
+     "id": "VRPxao3e_jY",
+     "artist": "Korn",
+     "title": "Right Now"
+    },
+    {
+     "id": "Dn8vzTsnPps",
+     "artist": "Limp Bizkit",
+     "title": "My Way"
+    },
+    {
+     "id": "YfjTZLxekig",
+     "artist": "Saliva",
+     "title": "Click Click Boom"
+    },
+    {
+     "id": "GVcY--XzeIc",
+     "artist": "Disturbed",
+     "title": "Stupify"
+    },
+    {
+     "id": "DWSlOCEzRGo",
+     "artist": "Disturbed",
+     "title": "Prayer"
+    },
+    {
+     "id": "uhqRMzoyV4g",
+     "artist": "Mudvayne",
+     "title": "Not Falling"
     }
    ]
   },
@@ -1568,6 +1773,36 @@
      "id": "l9WKZpC9UbU",
      "artist": "Story Of The Year",
      "title": "Until The Day I Die"
+    },
+    {
+     "id": "7pE8ReA5cn4",
+     "artist": "Sum 41",
+     "title": "The Hell Song"
+    },
+    {
+     "id": "By7ctqcWxyM",
+     "artist": "Sum 41",
+     "title": "Pieces"
+    },
+    {
+     "id": "aJXRFcyWgdk",
+     "artist": "The Used",
+     "title": "The Taste Of Ink"
+    },
+    {
+     "id": "CMJUy_HN-00",
+     "artist": "Sugarcult",
+     "title": "Bouncing Off The Walls"
+    },
+    {
+     "id": "uAmINmjpQxw",
+     "artist": "American Hi-Fi",
+     "title": "Flavor Of The Weak"
+    },
+    {
+     "id": "p-qfzH0vnOs",
+     "artist": "Goldfinger",
+     "title": "99 Red Balloons"
     }
    ]
   },
@@ -1893,6 +2128,51 @@
      "id": "vVXIK1xCRpY",
      "artist": "Audioslave",
      "title": "Show Me How to Live"
+    },
+    {
+     "id": "t5ZtotlZ0ug",
+     "artist": "Ash",
+     "title": "Burn Baby Burn"
+    },
+    {
+     "id": "SzBJQnD7TRM",
+     "artist": "Stereophonics",
+     "title": "Dakota"
+    },
+    {
+     "id": "OMaycNcPsHI",
+     "artist": "Placebo",
+     "title": "Every You Every Me"
+    },
+    {
+     "id": "ypr18UmxOas",
+     "artist": "Garbage",
+     "title": "I Think I'm Paranoid"
+    },
+    {
+     "id": "aUUSz54G6jc",
+     "artist": "HIM",
+     "title": "Wings of a Butterfly"
+    },
+    {
+     "id": "gpyRI1j9t6c",
+     "artist": "Chevelle",
+     "title": "Send the Pain Below"
+    },
+    {
+     "id": "trinU3VD1Zo",
+     "artist": "Chevelle",
+     "title": "The Red"
+    },
+    {
+     "id": "9JhsUFuqbCM",
+     "artist": "Velvet Revolver",
+     "title": "Fall To Pieces"
+    },
+    {
+     "id": "BKz2U4fvA4U",
+     "artist": "Velvet Revolver",
+     "title": "Slither"
     }
    ]
   },
