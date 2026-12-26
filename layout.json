@@ -146,6 +146,17 @@
       "my5",
       "channel 5"
      ]
+    },
+    {
+     "name": "U",
+     "note": "Dave and more",
+     "colour": "#5A3F86",
+     "match": [
+      "u",
+      "uktv play",
+      "u: tv"
+     ],
+     "search": "UKTV Play"
     }
    ]
   },
@@ -196,9 +207,10 @@
    ]
   }
  ],
+ "watchlist": [],
  "app": {
-  "code": 6,
-  "name": "1.5",
-  "sha256": "63a1400eb02125fcb6af8d7f0e0ada4db50db4b113f30e6f5ff0aaa09e217ac4"
+  "code": 7,
+  "name": "1.6",
+  "sha256": "c94529b89ce1d6bd1e48dd08b17eb3bc60c0bf30f0cecef3f3a8506bebd3da31"
  }
 }
