@@ -1,0 +1,499 @@
+{
+ "channels": [
+  {
+   "name": "Metal",
+   "videos": [
+    {
+     "id": "CD-E-LDc384",
+     "artist": "Metallica",
+     "title": "Enter Sandman"
+    },
+    {
+     "id": "tAGnKpE4NCI",
+     "artist": "Metallica",
+     "title": "Nothing Else Matters"
+    },
+    {
+     "id": "X4bgXH3sJ2Q",
+     "artist": "Iron Maiden",
+     "title": "The Trooper"
+    },
+    {
+     "id": "86URGgqONvA",
+     "artist": "Iron Maiden",
+     "title": "Run To The Hills"
+    },
+    {
+     "id": "WxnN05vOuSM",
+     "artist": "Iron Maiden",
+     "title": "The Number Of The Beast"
+    },
+    {
+     "id": "9d4ui9q7eDM",
+     "artist": "Megadeth",
+     "title": "Holy Wars...The Punishment Due"
+    },
+    {
+     "id": "W3q8Od5qJio",
+     "artist": "Rammstein",
+     "title": "Du Hast"
+    },
+    {
+     "id": "StZcUAPRRac",
+     "artist": "Rammstein",
+     "title": "Sonne"
+    },
+    {
+     "id": "NeQM1c-XCDc",
+     "artist": "Rammstein",
+     "title": "Deutschland"
+    },
+    {
+     "id": "EOnSh3QlpbQ",
+     "artist": "Rammstein",
+     "title": "Ich Will"
+    },
+    {
+     "id": "DelhLppPSxY",
+     "artist": "Avenged Sevenfold",
+     "title": "Hail To The King"
+    },
+    {
+     "id": "94bGzWyHbu0",
+     "artist": "Avenged Sevenfold",
+     "title": "Nightmare"
+    },
+    {
+     "id": "0jgrCKhxE1s",
+     "artist": "DragonForce",
+     "title": "Through The Fire And Flames"
+    },
+    {
+     "id": "WIKqgE4BwAY",
+     "artist": "BABYMETAL",
+     "title": "Gimme Chocolate!!"
+    },
+    {
+     "id": "EqQuihD0hoI",
+     "artist": "Rob Zombie",
+     "title": "Dragula"
+    },
+    {
+     "id": "QJJYpsA5tv8",
+     "artist": "Bring Me The Horizon",
+     "title": "Can You Feel My Heart"
+    },
+    {
+     "id": "u9Dg-g7t2l4",
+     "artist": "Disturbed",
+     "title": "The Sound Of Silence"
+    },
+    {
+     "id": "6fVE8kSM43I",
+     "artist": "Slipknot",
+     "title": "Duality"
+    },
+    {
+     "id": "5abamRO41fE",
+     "artist": "Slipknot",
+     "title": "Psychosocial"
+    }
+   ]
+  },
+  {
+   "name": "Nu metal",
+   "videos": [
+    {
+     "id": "qw2LU1yS7aw",
+     "artist": "Slipknot",
+     "title": "Before I Forget"
+    },
+    {
+     "id": "B1zCN0YhW1s",
+     "artist": "Slipknot",
+     "title": "Wait and Bleed"
+    },
+    {
+     "id": "CSvFpBOe8eY",
+     "artist": "System Of A Down",
+     "title": "Chop Suey!"
+    },
+    {
+     "id": "iywaBOMvYLI",
+     "artist": "System Of A Down",
+     "title": "Toxicity"
+    },
+    {
+     "id": "zUzd9KyIDrM",
+     "artist": "System Of A Down",
+     "title": "B.Y.O.B."
+    },
+    {
+     "id": "L-iepu3EtyE",
+     "artist": "System Of A Down",
+     "title": "Aerials"
+    },
+    {
+     "id": "eVTXPUF4Oz4",
+     "artist": "Linkin Park",
+     "title": "In The End"
+    },
+    {
+     "id": "kXYiU_JCYtU",
+     "artist": "Linkin Park",
+     "title": "Numb"
+    },
+    {
+     "id": "Gd9OhYroLN0",
+     "artist": "Linkin Park",
+     "title": "Crawling"
+    },
+    {
+     "id": "4qlCC1GOwFw",
+     "artist": "Linkin Park",
+     "title": "One Step Closer"
+    },
+    {
+     "id": "LYU-8IFcDPw",
+     "artist": "Linkin Park",
+     "title": "Faint"
+    },
+    {
+     "id": "ZpUYjpKg9KY",
+     "artist": "Limp Bizkit",
+     "title": "Break Stuff"
+    },
+    {
+     "id": "RYnFIRc0k6E",
+     "artist": "Limp Bizkit",
+     "title": "Rollin' (Air Raid Vehicle)"
+    },
+    {
+     "id": "jRGrNDV2mKc",
+     "artist": "Korn",
+     "title": "Freak On A Leash"
+    },
+    {
+     "id": "j0lSpNtjPM8",
+     "artist": "Papa Roach",
+     "title": "Last Resort"
+    },
+    {
+     "id": "09LTT0xwdfw",
+     "artist": "Disturbed",
+     "title": "Down With The Sickness"
+    },
+    {
+     "id": "XOzs1FehYOA",
+     "artist": "Deftones",
+     "title": "My Own Summer"
+    },
+    {
+     "id": "WPpDyIJdasg",
+     "artist": "Deftones",
+     "title": "Change (In The House Of Flies)"
+    },
+    {
+     "id": "CDl9ZMfj6aE",
+     "artist": "Alien Ant Farm",
+     "title": "Smooth Criminal"
+    },
+    {
+     "id": "04F4xlWSFh0",
+     "artist": "Drowning Pool",
+     "title": "Bodies"
+    },
+    {
+     "id": "3YxaaGgTQYM",
+     "artist": "Evanescence",
+     "title": "Bring Me To Life"
+    },
+    {
+     "id": "CdhqVtpR2ts",
+     "artist": "Evanescence",
+     "title": "Going Under"
+    }
+   ]
+  },
+  {
+   "name": "Pop punk and emo",
+   "videos": [
+    {
+     "id": "NUTGr5t3MoY",
+     "artist": "Green Day",
+     "title": "Basket Case"
+    },
+    {
+     "id": "Ee_uujKuJMI",
+     "artist": "Green Day",
+     "title": "American Idiot"
+    },
+    {
+     "id": "A1OqtIqzScI",
+     "artist": "Green Day",
+     "title": "Holiday"
+    },
+    {
+     "id": "Soa3gO7tL-c",
+     "artist": "Green Day",
+     "title": "Boulevard Of Broken Dreams"
+    },
+    {
+     "id": "9Ht5RZpzPqw",
+     "artist": "blink-182",
+     "title": "All The Small Things"
+    },
+    {
+     "id": "K7l5ZeVVoCA",
+     "artist": "blink-182",
+     "title": "What's My Age Again?"
+    },
+    {
+     "id": "vVy9Lgpg1m8",
+     "artist": "blink-182",
+     "title": "First Date"
+    },
+    {
+     "id": "QtTR-_Klcq8",
+     "artist": "The Offspring",
+     "title": "Pretty Fly (For A White Guy)"
+    },
+    {
+     "id": "ql9-82oV2JE",
+     "artist": "The Offspring",
+     "title": "You're Gonna Go Far, Kid"
+    },
+    {
+     "id": "CMX2lPum_pg",
+     "artist": "Sum 41",
+     "title": "Fat Lip"
+    },
+    {
+     "id": "emGri7i8Y2Y",
+     "artist": "Sum 41",
+     "title": "In Too Deep"
+    },
+    {
+     "id": "qO-mSLxih-c",
+     "artist": "Sum 41",
+     "title": "Still Waiting"
+    },
+    {
+     "id": "RRKJiM9Njr8",
+     "artist": "My Chemical Romance",
+     "title": "Welcome To The Black Parade"
+    },
+    {
+     "id": "UCCyoocDxBA",
+     "artist": "My Chemical Romance",
+     "title": "Helena"
+    },
+    {
+     "id": "dhZTNgAs4Fc",
+     "artist": "My Chemical Romance",
+     "title": "I'm Not Okay (I Promise)"
+    },
+    {
+     "id": "k6EQAOmJrbw",
+     "artist": "My Chemical Romance",
+     "title": "Teenagers"
+    },
+    {
+     "id": "8bbTtPL1jRs",
+     "artist": "My Chemical Romance",
+     "title": "Famous Last Words"
+    },
+    {
+     "id": "aCyGvGEtOwc",
+     "artist": "Paramore",
+     "title": "Misery Business"
+    },
+    {
+     "id": "RvnkAtWcKYg",
+     "artist": "Paramore",
+     "title": "Decode"
+    },
+    {
+     "id": "1kz6hNDlEEg",
+     "artist": "Paramore",
+     "title": "That's What You Get"
+    },
+    {
+     "id": "uhG-vLZrb-g",
+     "artist": "Fall Out Boy",
+     "title": "Sugar, We're Goin Down"
+    },
+    {
+     "id": "C6MOKXm8x50",
+     "artist": "Fall Out Boy",
+     "title": "Dance, Dance"
+    },
+    {
+     "id": "onzL0EM1pKY",
+     "artist": "Fall Out Boy",
+     "title": "Thnks fr th Mmrs"
+    },
+    {
+     "id": "vc6vs-l5dkc",
+     "artist": "Panic! At The Disco",
+     "title": "I Write Sins Not Tragedies"
+    },
+    {
+     "id": "oKsxPW6i3pM",
+     "artist": "Jimmy Eat World",
+     "title": "The Middle"
+    },
+    {
+     "id": "e8X3ACToii0",
+     "artist": "Rise Against",
+     "title": "Savior"
+    },
+    {
+     "id": "FC3y9llDXuM",
+     "artist": "Wheatus",
+     "title": "Teenage Dirtbag"
+    }
+   ]
+  },
+  {
+   "name": "Grunge and alternative",
+   "videos": [
+    {
+     "id": "hTWKbfoikeg",
+     "artist": "Nirvana",
+     "title": "Smells Like Teen Spirit"
+    },
+    {
+     "id": "vabnZ9-ex7o",
+     "artist": "Nirvana",
+     "title": "Come As You Are"
+    },
+    {
+     "id": "n6P0SitRwy8",
+     "artist": "Nirvana",
+     "title": "Heart-Shaped Box"
+    },
+    {
+     "id": "eBG7P-K-r1Y",
+     "artist": "Foo Fighters",
+     "title": "Everlong"
+    },
+    {
+     "id": "SBjQ9tuuTJQ",
+     "artist": "Foo Fighters",
+     "title": "The Pretender"
+    },
+    {
+     "id": "h_L4Rixya64",
+     "artist": "Foo Fighters",
+     "title": "Best Of You"
+    },
+    {
+     "id": "1VQ_3sBZEm0",
+     "artist": "Foo Fighters",
+     "title": "Learn To Fly"
+    },
+    {
+     "id": "3mbBbFH9fAg",
+     "artist": "Soundgarden",
+     "title": "Black Hole Sun"
+    },
+    {
+     "id": "TAqZb52sgpU",
+     "artist": "Alice In Chains",
+     "title": "Man in the Box"
+    },
+    {
+     "id": "Nco_kh8xJDs",
+     "artist": "Alice In Chains",
+     "title": "Would?"
+    },
+    {
+     "id": "bWXazVhlyxQ",
+     "artist": "Rage Against The Machine",
+     "title": "Killing In The Name"
+    },
+    {
+     "id": "3L4YrGaR8E4",
+     "artist": "Rage Against The Machine",
+     "title": "Bulls On Parade"
+    },
+    {
+     "id": "3dm_5qWWDV8",
+     "artist": "Muse",
+     "title": "Hysteria"
+    },
+    {
+     "id": "dbB-mICjkQM",
+     "artist": "Muse",
+     "title": "Plug In Baby"
+    },
+    {
+     "id": "Xsp3_a-PMTw",
+     "artist": "Muse",
+     "title": "Supermassive Black Hole"
+    },
+    {
+     "id": "s88r_q7oufE",
+     "artist": "Queens Of The Stone Age",
+     "title": "No One Knows"
+    },
+    {
+     "id": "DcHKOC64KnE",
+     "artist": "Queens Of The Stone Age",
+     "title": "Go With The Flow"
+    },
+    {
+     "id": "7QU1nvuxaMA",
+     "artist": "Audioslave",
+     "title": "Like a Stone"
+    }
+   ]
+  },
+  {
+   "name": "Classic rock",
+   "videos": [
+    {
+     "id": "v2AC41dglnM",
+     "artist": "AC/DC",
+     "title": "Thunderstruck"
+    },
+    {
+     "id": "pAgnJDJN4VA",
+     "artist": "AC/DC",
+     "title": "Back In Black"
+    },
+    {
+     "id": "l482T0yNkeo",
+     "artist": "AC/DC",
+     "title": "Highway to Hell"
+    },
+    {
+     "id": "1w7OgIMMRc4",
+     "artist": "Guns N' Roses",
+     "title": "Sweet Child O' Mine"
+    },
+    {
+     "id": "o1tj2zJ2Wvg",
+     "artist": "Guns N' Roses",
+     "title": "Welcome To The Jungle"
+    },
+    {
+     "id": "8SbUC-UaAxE",
+     "artist": "Guns N' Roses",
+     "title": "November Rain"
+    },
+    {
+     "id": "Rbm6GXllBiw",
+     "artist": "Guns N' Roses",
+     "title": "Paradise City"
+    },
+    {
+     "id": "tKjZuykKY1I",
+     "artist": "The Darkness",
+     "title": "I Believe In A Thing Called Love"
+    }
+   ]
+  }
+ ]
+}
