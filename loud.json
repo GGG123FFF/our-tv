@@ -1683,6 +1683,136 @@
      "id": "0Gjx-ZQuQ_Y",
      "artist": "Uncle Kracker",
      "title": "Follow Me"
+    },
+    {
+     "id": "5mTq0QvUbv8",
+     "artist": "Foo Fighters",
+     "title": "DOA"
+    },
+    {
+     "id": "coatlRPYpcE",
+     "artist": "Foo Fighters",
+     "title": "Generator"
+    },
+    {
+     "id": "aUultIb2pPc",
+     "artist": "Sum 41",
+     "title": "We're All To Blame"
+    },
+    {
+     "id": "X-iBGSLkfCU",
+     "artist": "Sum 41",
+     "title": "Motivation"
+    },
+    {
+     "id": "MTCufwwHi2k",
+     "artist": "Sum 41",
+     "title": "Makes No Difference"
+    },
+    {
+     "id": "AOTjtt9de9A",
+     "artist": "Sum 41",
+     "title": "Over My Head (Better Off Dead)"
+    },
+    {
+     "id": "1Bl08yf0hOU",
+     "artist": "Sum 41",
+     "title": "Pain For Pleasure"
+    },
+    {
+     "id": "_RrA-R5VHQs",
+     "artist": "Evanescence",
+     "title": "Call Me When You're Sober"
+    },
+    {
+     "id": "XBYhQnjyrWo",
+     "artist": "Evanescence",
+     "title": "Sweet Sacrifice"
+    },
+    {
+     "id": "GZb_mqH2zJY",
+     "artist": "Fall Out Boy",
+     "title": "Grand Theft Autumn / Where Is Your Boy"
+    },
+    {
+     "id": "UEzhlFqtAJk",
+     "artist": "Fall Out Boy",
+     "title": "Saturday"
+    },
+    {
+     "id": "qL02p9KhABo",
+     "artist": "Fall Out Boy",
+     "title": "Dead On Arrival"
+    },
+    {
+     "id": "H2M7zo8ZziE",
+     "artist": "Simple Plan",
+     "title": "I'd Do Anything"
+    },
+    {
+     "id": "qvpNa5O-0-8",
+     "artist": "Simple Plan",
+     "title": "Addicted"
+    },
+    {
+     "id": "ZQ7oqmikZDQ",
+     "artist": "Simple Plan",
+     "title": "Untitled"
+    },
+    {
+     "id": "Lpds3V90VbM",
+     "artist": "Simple Plan",
+     "title": "Shut Up!"
+    },
+    {
+     "id": "ohNy5F0Wdv0",
+     "artist": "Simple Plan",
+     "title": "Crazy"
+    },
+    {
+     "id": "-VMFdpdDYYA",
+     "artist": "Nickelback",
+     "title": "Someday"
+    },
+    {
+     "id": "FIjRo-gMlKE",
+     "artist": "Nickelback",
+     "title": "Figured You Out"
+    },
+    {
+     "id": "1GSWc3S3FY0",
+     "artist": "Nickelback",
+     "title": "Feelin' Way Too Damn Good"
+    },
+    {
+     "id": "_JQiEs32SqQ",
+     "artist": "Nickelback",
+     "title": "Savin' Me"
+    },
+    {
+     "id": "GP7zpdwo3Xo",
+     "artist": "Nickelback",
+     "title": "Far Away"
+    },
+    {
+     "id": "hYXb0ZqKucA",
+     "artist": "Nickelback",
+     "title": "Never Again"
+    },
+    {
+     "id": "wmin5WkOuPw",
+     "artist": "The Prodigy",
+     "title": "Firestarter"
+    },
+    {
+     "id": "6_PAHbqq-o4",
+     "artist": "The Prodigy",
+     "title": "Breathe"
+    },
+    {
+     "id": "FglU0X-Vyrw",
+     "artist": "The Prodigy",
+     "title": "Baby's Got A Temper"
     }
    ]
   },
@@ -3288,6 +3418,176 @@
      "id": "ubXx6t4aU54",
      "artist": "Bring Me The Horizon",
      "title": "Shadow Moses"
+    },
+    {
+     "id": "3mbvWn1EY6g",
+     "artist": "Motörhead",
+     "title": "Ace Of Spades"
+    },
+    {
+     "id": "LZ5fIKmn1ok",
+     "artist": "Motörhead",
+     "title": "Killed By Death"
+    },
+    {
+     "id": "0qanF-91aJo",
+     "artist": "Black Sabbath",
+     "title": "Paranoid"
+    },
+    {
+     "id": "L397TWLwrUU",
+     "artist": "Judas Priest",
+     "title": "Breaking The Law"
+    },
+    {
+     "id": "nM__lPTWThU",
+     "artist": "Judas Priest",
+     "title": "Painkiller"
+    },
+    {
+     "id": "gEeJbXcxy1k",
+     "artist": "Judas Priest",
+     "title": "Living After Midnight"
+    },
+    {
+     "id": "WtuoFv4dcwM",
+     "artist": "Judas Priest",
+     "title": "You've Got Another Thing Coming"
+    },
+    {
+     "id": "JhY9GOhFwN4",
+     "artist": "Judas Priest",
+     "title": "Turbo Lover"
+    },
+    {
+     "id": "Ij99dud8-0A",
+     "artist": "Iron Maiden",
+     "title": "Wasted Years"
+    },
+    {
+     "id": "Xg9aQvjMS60",
+     "artist": "Iron Maiden",
+     "title": "Aces High"
+    },
+    {
+     "id": "9qbRHY1l0vc",
+     "artist": "Iron Maiden",
+     "title": "2 Minutes To Midnight"
+    },
+    {
+     "id": "p4w2BZXL6Ss",
+     "artist": "Iron Maiden",
+     "title": "Flight Of Icarus"
+    },
+    {
+     "id": "Kvqr366Op3k",
+     "artist": "Iron Maiden",
+     "title": "Can I Play With Madness"
+    },
+    {
+     "id": "-sQ3Af3DpeM",
+     "artist": "Iron Maiden",
+     "title": "The Wicker Man"
+    },
+    {
+     "id": "M6JpxDebokM",
+     "artist": "Iron Maiden",
+     "title": "The Evil That Men Do"
+    },
+    {
+     "id": "CTt1vk9nM9c",
+     "artist": "Iron Maiden",
+     "title": "Be Quick Or Be Dead"
+    },
+    {
+     "id": "m0J7XnbUN5o",
+     "artist": "Iron Maiden",
+     "title": "Bring Your Daughter To The Slaughter"
+    },
+    {
+     "id": "xPV4jlOlWjA",
+     "artist": "Iron Maiden",
+     "title": "Holy Smoke"
+    },
+    {
+     "id": "SbWeP7KkeCU",
+     "artist": "Iron Maiden",
+     "title": "Wasting Love"
+    },
+    {
+     "id": "fX5aMvCd7JE",
+     "artist": "Iron Maiden",
+     "title": "Wildest Dreams"
+    },
+    {
+     "id": "MhUUTvgjUFQ",
+     "artist": "Iron Maiden",
+     "title": "From Here To Eternity"
+    },
+    {
+     "id": "UJsl-bB7lmk",
+     "artist": "Iron Maiden",
+     "title": "Stranger In A Strange Land"
+    },
+    {
+     "id": "wAnVnp-eVYk",
+     "artist": "Iron Maiden",
+     "title": "Out Of The Silent Planet"
+    },
+    {
+     "id": "jvnfCfWnybY",
+     "artist": "Iron Maiden",
+     "title": "Different World"
+    },
+    {
+     "id": "3jkREP29170",
+     "artist": "Iron Maiden",
+     "title": "Women In Uniform"
+    },
+    {
+     "id": "u5UqJWRV55E",
+     "artist": "Iron Maiden",
+     "title": "Man On The Edge"
+    },
+    {
+     "id": "YbMGXXrF7ac",
+     "artist": "Iron Maiden",
+     "title": "Tailgunner"
+    },
+    {
+     "id": "E9yLBNa-iCQ",
+     "artist": "Iron Maiden",
+     "title": "Futureal"
+    },
+    {
+     "id": "s5Q_rbs9ul8",
+     "artist": "Iron Maiden",
+     "title": "The Clairvoyant"
+    },
+    {
+     "id": "FhBnW7bZHEE",
+     "artist": "Iron Maiden",
+     "title": "The Writing On The Wall"
+    },
+    {
+     "id": "eRV9uPr4Dz4",
+     "artist": "Metallica",
+     "title": "Until It Sleeps"
+    },
+    {
+     "id": "CBJey2dkiAI",
+     "artist": "Metallica",
+     "title": "Hero of the Day"
+    },
+    {
+     "id": "4FKYsUEuvIo",
+     "artist": "Metallica",
+     "title": "Mama Said"
+    },
+    {
+     "id": "G-Bn_kD6QN4",
+     "artist": "Metallica",
+     "title": "The Unforgiven II"
     }
    ]
   },
@@ -3748,6 +4048,91 @@
      "id": "BE_0m5OkyN4",
      "artist": "TRUSTcompany",
      "title": "Downfall"
+    },
+    {
+     "id": "yZIummTz9mM",
+     "artist": "Linkin Park",
+     "title": "Leave Out All The Rest"
+    },
+    {
+     "id": "ysSxxIqKNN0",
+     "artist": "Linkin Park",
+     "title": "New Divide"
+    },
+    {
+     "id": "5qF_qbaWt3Q",
+     "artist": "Linkin Park",
+     "title": "Waiting For The End"
+    },
+    {
+     "id": "ScNNfyq3d_w",
+     "artist": "Linkin Park",
+     "title": "Castle Of Glass"
+    },
+    {
+     "id": "dxytyRy-O1k",
+     "artist": "Linkin Park",
+     "title": "Burn It Down"
+    },
+    {
+     "id": "51iquRYKPbs",
+     "artist": "Linkin Park",
+     "title": "The Catalyst"
+    },
+    {
+     "id": "b9jsELTA3AM",
+     "artist": "Slipknot",
+     "title": "The Nameless"
+    },
+    {
+     "id": "xKcbYUwmmlE",
+     "artist": "Slipknot",
+     "title": "Vermilion"
+    },
+    {
+     "id": "LXEKuttVRIo",
+     "artist": "Slipknot",
+     "title": "Snuff"
+    },
+    {
+     "id": "9gsAz6S_zSw",
+     "artist": "Slipknot",
+     "title": "Dead Memories"
+    },
+    {
+     "id": "PAAvNmoqDq0",
+     "artist": "Slipknot",
+     "title": "Sulfur"
+    },
+    {
+     "id": "XEEasR7hVhA",
+     "artist": "Slipknot",
+     "title": "The Devil In I"
+    },
+    {
+     "id": "VpATBBRajP8",
+     "artist": "Slipknot",
+     "title": "Unsainted"
+    },
+    {
+     "id": "_RrA-R5VHQs",
+     "artist": "Evanescence",
+     "title": "Call Me When You're Sober"
+    },
+    {
+     "id": "XBYhQnjyrWo",
+     "artist": "Evanescence",
+     "title": "Sweet Sacrifice"
+    },
+    {
+     "id": "Kw2Ic_2XdVQ",
+     "artist": "Evanescence",
+     "title": "Good Enough"
+    },
+    {
+     "id": "wVWazHTunSI",
+     "artist": "Evanescence",
+     "title": "What You Want"
     }
    ]
   },
@@ -4428,6 +4813,131 @@
      "id": "JqtDJyWlRFQ",
      "artist": "Atreyu",
      "title": "Right Side of the Bed"
+    },
+    {
+     "id": "aUultIb2pPc",
+     "artist": "Sum 41",
+     "title": "We're All To Blame"
+    },
+    {
+     "id": "X-iBGSLkfCU",
+     "artist": "Sum 41",
+     "title": "Motivation"
+    },
+    {
+     "id": "MTCufwwHi2k",
+     "artist": "Sum 41",
+     "title": "Makes No Difference"
+    },
+    {
+     "id": "AOTjtt9de9A",
+     "artist": "Sum 41",
+     "title": "Over My Head (Better Off Dead)"
+    },
+    {
+     "id": "PEz2d49XTk0",
+     "artist": "Sum 41",
+     "title": "Underclass Hero"
+    },
+    {
+     "id": "PHx-xqs3hO8",
+     "artist": "Sum 41",
+     "title": "Walking Disaster"
+    },
+    {
+     "id": "g8z-qP34-1Y",
+     "artist": "Sum 41",
+     "title": "With Me"
+    },
+    {
+     "id": "1Bl08yf0hOU",
+     "artist": "Sum 41",
+     "title": "Pain For Pleasure"
+    },
+    {
+     "id": "y-MaaxgdUT4",
+     "artist": "Paramore",
+     "title": "Pressure"
+    },
+    {
+     "id": "mgJ8BZi3vTA",
+     "artist": "Paramore",
+     "title": "Emergency"
+    },
+    {
+     "id": "4EHIpDcZvB0",
+     "artist": "Paramore",
+     "title": "All We Know"
+    },
+    {
+     "id": "_TYlOXVdVcQ",
+     "artist": "Paramore",
+     "title": "Hallelujah"
+    },
+    {
+     "id": "A63VwWz1ij0",
+     "artist": "Paramore",
+     "title": "Brick By Boring Brick"
+    },
+    {
+     "id": "-J7J_IWUhls",
+     "artist": "Paramore",
+     "title": "The Only Exception"
+    },
+    {
+     "id": "f5howHv3F54",
+     "artist": "Paramore",
+     "title": "Careful"
+    },
+    {
+     "id": "OblL026SvD4",
+     "artist": "Paramore",
+     "title": "Still Into You"
+    },
+    {
+     "id": "GZb_mqH2zJY",
+     "artist": "Fall Out Boy",
+     "title": "Grand Theft Autumn / Where Is Your Boy"
+    },
+    {
+     "id": "UEzhlFqtAJk",
+     "artist": "Fall Out Boy",
+     "title": "Saturday"
+    },
+    {
+     "id": "qL02p9KhABo",
+     "artist": "Fall Out Boy",
+     "title": "Dead On Arrival"
+    },
+    {
+     "id": "H2M7zo8ZziE",
+     "artist": "Simple Plan",
+     "title": "I'd Do Anything"
+    },
+    {
+     "id": "qvpNa5O-0-8",
+     "artist": "Simple Plan",
+     "title": "Addicted"
+    },
+    {
+     "id": "ZQ7oqmikZDQ",
+     "artist": "Simple Plan",
+     "title": "Untitled"
+    },
+    {
+     "id": "Lpds3V90VbM",
+     "artist": "Simple Plan",
+     "title": "Shut Up!"
+    },
+    {
+     "id": "ohNy5F0Wdv0",
+     "artist": "Simple Plan",
+     "title": "Crazy"
+    },
+    {
+     "id": "msumWLbq1Dk",
+     "artist": "Simple Plan",
+     "title": "When I'm Gone"
     }
    ]
   },
@@ -4978,6 +5488,221 @@
      "id": "0Gjx-ZQuQ_Y",
      "artist": "Uncle Kracker",
      "title": "Follow Me"
+    },
+    {
+     "id": "GLvohMXgcBo",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Under The Bridge"
+    },
+    {
+     "id": "Mr_uHJPUlO8",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Give It Away"
+    },
+    {
+     "id": "C6jElKMMOWM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Suck My Kiss"
+    },
+    {
+     "id": "iyu04pqC8lE",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Breaking The Girl"
+    },
+    {
+     "id": "0XcN12uVHeQ",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Soul To Squeeze"
+    },
+    {
+     "id": "vV8IAOojoAA",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Aeroplane"
+    },
+    {
+     "id": "0kT5w27YxyI",
+     "artist": "Red Hot Chili Peppers",
+     "title": "My Friends"
+    },
+    {
+     "id": "xmyuJZH3RAc",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Warped"
+    },
+    {
+     "id": "WkkKStRwokQ",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Coffee Shop"
+    },
+    {
+     "id": "11GYvfYjyV0",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Road Trippin'"
+    },
+    {
+     "id": "CoOibAstPJ4",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Universally Speaking"
+    },
+    {
+     "id": "TYYW_WwYHuM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Fortune Faded"
+    },
+    {
+     "id": "oDNcL1VP3rY",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Tell Me Baby"
+    },
+    {
+     "id": "v-nNksBWxNI",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Desecration Smile"
+    },
+    {
+     "id": "OM9uMJWtNww",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Hump de Bump"
+    },
+    {
+     "id": "RtBbinpK5XI",
+     "artist": "Red Hot Chili Peppers",
+     "title": "The Adventures of Rain Dance Maggie"
+    },
+    {
+     "id": "Q0oIoR9mLwc",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Dark Necessities"
+    },
+    {
+     "id": "OS8taasZl8k",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Black Summer"
+    },
+    {
+     "id": "5mTq0QvUbv8",
+     "artist": "Foo Fighters",
+     "title": "DOA"
+    },
+    {
+     "id": "coatlRPYpcE",
+     "artist": "Foo Fighters",
+     "title": "Generator"
+    },
+    {
+     "id": "-VMFdpdDYYA",
+     "artist": "Nickelback",
+     "title": "Someday"
+    },
+    {
+     "id": "FIjRo-gMlKE",
+     "artist": "Nickelback",
+     "title": "Figured You Out"
+    },
+    {
+     "id": "1GSWc3S3FY0",
+     "artist": "Nickelback",
+     "title": "Feelin' Way Too Damn Good"
+    },
+    {
+     "id": "_JQiEs32SqQ",
+     "artist": "Nickelback",
+     "title": "Savin' Me"
+    },
+    {
+     "id": "GP7zpdwo3Xo",
+     "artist": "Nickelback",
+     "title": "Far Away"
+    },
+    {
+     "id": "hYXb0ZqKucA",
+     "artist": "Nickelback",
+     "title": "Never Again"
+    },
+    {
+     "id": "BxgeSv88c2w",
+     "artist": "Nickelback",
+     "title": "Burn It To The Ground"
+    },
+    {
+     "id": "T0_zzCLLRvE",
+     "artist": "Soundgarden",
+     "title": "Spoonman"
+    },
+    {
+     "id": "ySzrJ4GRF7s",
+     "artist": "Soundgarden",
+     "title": "Fell On Black Days"
+    },
+    {
+     "id": "pBZs_Py-1_0",
+     "artist": "Soundgarden",
+     "title": "Rusty Cage"
+    },
+    {
+     "id": "XmIqIVxUuKs",
+     "artist": "Soundgarden",
+     "title": "Burden In My Hand"
+    },
+    {
+     "id": "sC2GjXMk7i4",
+     "artist": "Soundgarden",
+     "title": "Blow Up The Outside World"
+    },
+    {
+     "id": "f8nkHrv_4Mg",
+     "artist": "Soundgarden",
+     "title": "Pretty Noose"
+    },
+    {
+     "id": "dbckIuT_YDc",
+     "artist": "Soundgarden",
+     "title": "The Day I Tried To Live"
+    },
+    {
+     "id": "sNh-iw7gsuI",
+     "artist": "Soundgarden",
+     "title": "Outshined"
+    },
+    {
+     "id": "wmin5WkOuPw",
+     "artist": "The Prodigy",
+     "title": "Firestarter"
+    },
+    {
+     "id": "6_PAHbqq-o4",
+     "artist": "The Prodigy",
+     "title": "Breathe"
+    },
+    {
+     "id": "_mej5wS7viw",
+     "artist": "The Prodigy",
+     "title": "Poison"
+    },
+    {
+     "id": "YV78vobCyIo",
+     "artist": "The Prodigy",
+     "title": "Voodoo People"
+    },
+    {
+     "id": "svJvT6ruolA",
+     "artist": "The Prodigy",
+     "title": "No Good (Start The Dance)"
+    },
+    {
+     "id": "xMVTKOoy1uk",
+     "artist": "The Prodigy",
+     "title": "Omen"
+    },
+    {
+     "id": "FglU0X-Vyrw",
+     "artist": "The Prodigy",
+     "title": "Baby's Got A Temper"
+    },
+    {
+     "id": "a4eav7dFvc8",
+     "artist": "The Prodigy",
+     "title": "Out Of Space"
     }
    ]
   },
@@ -5328,6 +6053,821 @@
      "id": "HivQqTtiHVw",
      "artist": "David Bowie",
      "title": "Modern Love"
+    },
+    {
+     "id": "lDK9QqIzhwk",
+     "artist": "Bon Jovi",
+     "title": "Livin' On A Prayer"
+    },
+    {
+     "id": "vx2u5uUu3DE",
+     "artist": "Bon Jovi",
+     "title": "It's My Life"
+    },
+    {
+     "id": "KrZHPOeOxQQ",
+     "artist": "Bon Jovi",
+     "title": "You Give Love A Bad Name"
+    },
+    {
+     "id": "SRvCvsRp5ho",
+     "artist": "Bon Jovi",
+     "title": "Wanted Dead Or Alive"
+    },
+    {
+     "id": "9BMwcO6_hyA",
+     "artist": "Bon Jovi",
+     "title": "Always"
+    },
+    {
+     "id": "NvR60Wg9R7Q",
+     "artist": "Bon Jovi",
+     "title": "Bed Of Roses"
+    },
+    {
+     "id": "h3Yrhv33Zb8",
+     "artist": "Aerosmith",
+     "title": "Love In An Elevator"
+    },
+    {
+     "id": "RqQn2ADZE1A",
+     "artist": "Aerosmith",
+     "title": "Janie's Got A Gun"
+    },
+    {
+     "id": "nf0oXY4nDxE",
+     "artist": "Aerosmith",
+     "title": "Dude (Looks Like A Lady)"
+    },
+    {
+     "id": "7nqcL0mjMjw",
+     "artist": "Aerosmith",
+     "title": "Livin' On The Edge"
+    },
+    {
+     "id": "JkK8g6FMEXE",
+     "artist": "Aerosmith",
+     "title": "I Don't Want to Miss a Thing"
+    },
+    {
+     "id": "NMNgbISmF4I",
+     "artist": "Aerosmith",
+     "title": "Crazy"
+    },
+    {
+     "id": "qfNmyxV2Ncw",
+     "artist": "Aerosmith",
+     "title": "Cryin'"
+    },
+    {
+     "id": "4B_UYYPb-Gk",
+     "artist": "Run-DMC and Aerosmith",
+     "title": "Walk This Way"
+    },
+    {
+     "id": "Lo2qQmj0_h4",
+     "artist": "AC/DC",
+     "title": "You Shook Me All Night Long"
+    },
+    {
+     "id": "etAIpkdhU9Q",
+     "artist": "AC/DC",
+     "title": "Hells Bells"
+    },
+    {
+     "id": "PiZHNw1MtzI",
+     "artist": "AC/DC",
+     "title": "Who Made Who"
+    },
+    {
+     "id": "nLsXJitaiVo",
+     "artist": "AC/DC",
+     "title": "Big Gun"
+    },
+    {
+     "id": "ErvgV4P6Fzc",
+     "artist": "Guns N' Roses",
+     "title": "Patience"
+    },
+    {
+     "id": "zRIbf6JqkNc",
+     "artist": "Guns N' Roses",
+     "title": "Don't Cry"
+    },
+    {
+     "id": "6D9vAItORgE",
+     "artist": "Guns N' Roses",
+     "title": "Live And Let Die"
+    },
+    {
+     "id": "atxUuldUcfI",
+     "artist": "Journey",
+     "title": "Any Way You Want It"
+    },
+    {
+     "id": "LatorN4P9aA",
+     "artist": "Journey",
+     "title": "Separate Ways (Worlds Apart)"
+    },
+    {
+     "id": "VcjzHMhBtf0",
+     "artist": "Journey",
+     "title": "Don't Stop Believin'"
+    },
+    {
+     "id": "9jK-NcRmVcw",
+     "artist": "Europe",
+     "title": "The Final Countdown"
+    },
+    {
+     "id": "WyF8RHM1OCg",
+     "artist": "Whitesnake",
+     "title": "Here I Go Again"
+    },
+    {
+     "id": "GOJk0HW_hJw",
+     "artist": "Whitesnake",
+     "title": "Is This Love"
+    },
+    {
+     "id": "swPt9HBRXuE",
+     "artist": "Whitesnake",
+     "title": "Still of the Night"
+    },
+    {
+     "id": "UCxgbOBVSfM",
+     "artist": "Scorpions",
+     "title": "Rock You Like A Hurricane"
+    },
+    {
+     "id": "n4RjJKxsamQ",
+     "artist": "Scorpions",
+     "title": "Wind Of Change"
+    },
+    {
+     "id": "7pOr3dBFAeY",
+     "artist": "Scorpions",
+     "title": "Still Loving You"
+    },
+    {
+     "id": "Ae829mFAGGE",
+     "artist": "ZZ Top",
+     "title": "Gimme All Your Lovin'"
+    },
+    {
+     "id": "7wRHBLwpASw",
+     "artist": "ZZ Top",
+     "title": "Sharp Dressed Man"
+    },
+    {
+     "id": "3mbvWn1EY6g",
+     "artist": "Motörhead",
+     "title": "Ace Of Spades"
+    },
+    {
+     "id": "LZ5fIKmn1ok",
+     "artist": "Motörhead",
+     "title": "Killed By Death"
+    },
+    {
+     "id": "0qanF-91aJo",
+     "artist": "Black Sabbath",
+     "title": "Paranoid"
+    },
+    {
+     "id": "wTP2RUD_cL0",
+     "artist": "Dire Straits",
+     "title": "Money For Nothing"
+    },
+    {
+     "id": "kd9TlGDZGkI",
+     "artist": "Dire Straits",
+     "title": "Walk Of Life"
+    },
+    {
+     "id": "h0ffIJ7ZO4U",
+     "artist": "Dire Straits",
+     "title": "Sultans Of Swing"
+    },
+    {
+     "id": "CmXWkMlKFkI",
+     "artist": "Mötley Crüe",
+     "title": "Kickstart My Heart"
+    },
+    {
+     "id": "Gmrh42foUsg",
+     "artist": "Mötley Crüe",
+     "title": "Home Sweet Home"
+    },
+    {
+     "id": "d2XdmyBtCRQ",
+     "artist": "Mötley Crüe",
+     "title": "Girls Girls Girls"
+    },
+    {
+     "id": "Qq4j1LtCdww",
+     "artist": "Alice Cooper",
+     "title": "Poison"
+    },
+    {
+     "id": "XcAl93uEYUA",
+     "artist": "Alice Cooper",
+     "title": "Hey Stoopid"
+    },
+    {
+     "id": "4xmckWVPRaI",
+     "artist": "Twisted Sister",
+     "title": "We're Not Gonna Take It"
+    },
+    {
+     "id": "SRwrg0db_zY",
+     "artist": "Twisted Sister",
+     "title": "I Wanna Rock"
+    },
+    {
+     "id": "BlRS7j8lK24",
+     "artist": "KISS",
+     "title": "Crazy Crazy Nights"
+    },
+    {
+     "id": "ZhIsAZO5gl0",
+     "artist": "KISS",
+     "title": "I Was Made For Lovin' You"
+    },
+    {
+     "id": "Ff9efKdyz84",
+     "artist": "KISS",
+     "title": "Rock And Roll All Nite"
+    },
+    {
+     "id": "9X_ViIPA-Gc",
+     "artist": "Meat Loaf",
+     "title": "I'd Do Anything For Love"
+    },
+    {
+     "id": "3QGMCSCFoKA",
+     "artist": "Meat Loaf",
+     "title": "Bat Out of Hell"
+    },
+    {
+     "id": "5_xqb416S7o",
+     "artist": "Thin Lizzy",
+     "title": "The Boys Are Back In Town"
+    },
+    {
+     "id": "gZ_kez7WVUU",
+     "artist": "Deep Purple",
+     "title": "Perfect Strangers"
+    },
+    {
+     "id": "VdphvuyaV_I",
+     "artist": "Billy Idol",
+     "title": "Rebel Yell"
+    },
+    {
+     "id": "AAZQaYKZMTI",
+     "artist": "Billy Idol",
+     "title": "White Wedding"
+    },
+    {
+     "id": "FG1NrQYXjLU",
+     "artist": "Billy Idol",
+     "title": "Dancing With Myself"
+    },
+    {
+     "id": "9OFpfTd0EIs",
+     "artist": "Billy Idol",
+     "title": "Eyes Without A Face"
+    },
+    {
+     "id": "NCZuYS-9qaw",
+     "artist": "Billy Idol",
+     "title": "Cradle Of Love"
+    },
+    {
+     "id": "dw1oM7LBbxE",
+     "artist": "Billy Idol",
+     "title": "Flesh For Fantasy"
+    },
+    {
+     "id": "0UIB9Y4OFPs",
+     "artist": "Def Leppard",
+     "title": "Pour Some Sugar On Me"
+    },
+    {
+     "id": "ecFPU--vvf0",
+     "artist": "Def Leppard",
+     "title": "Animal"
+    },
+    {
+     "id": "jaiaaar88EM",
+     "artist": "Def Leppard",
+     "title": "Hysteria"
+    },
+    {
+     "id": "urNFQw8VIvA",
+     "artist": "Def Leppard",
+     "title": "Armageddon It"
+    },
+    {
+     "id": "1F_1JTvG_Eg",
+     "artist": "Def Leppard",
+     "title": "Photograph"
+    },
+    {
+     "id": "BO1Nae_EBvQ",
+     "artist": "Def Leppard",
+     "title": "Let's Get Rocked"
+    },
+    {
+     "id": "W4XiSFyYRE8",
+     "artist": "Def Leppard",
+     "title": "Love Bites"
+    },
+    {
+     "id": "VWg_g7-sIn0",
+     "artist": "Def Leppard",
+     "title": "Rocket"
+    },
+    {
+     "id": "d7ew_jIxLa8",
+     "artist": "Def Leppard",
+     "title": "When Love & Hate Collide"
+    },
+    {
+     "id": "L397TWLwrUU",
+     "artist": "Judas Priest",
+     "title": "Breaking The Law"
+    },
+    {
+     "id": "nM__lPTWThU",
+     "artist": "Judas Priest",
+     "title": "Painkiller"
+    },
+    {
+     "id": "gEeJbXcxy1k",
+     "artist": "Judas Priest",
+     "title": "Living After Midnight"
+    },
+    {
+     "id": "WtuoFv4dcwM",
+     "artist": "Judas Priest",
+     "title": "You've Got Another Thing Coming"
+    },
+    {
+     "id": "JhY9GOhFwN4",
+     "artist": "Judas Priest",
+     "title": "Turbo Lover"
+    }
+   ]
+  },
+  {
+   "name": "Stadium rock",
+   "videos": [
+    {
+     "id": "v2AC41dglnM",
+     "artist": "AC/DC",
+     "title": "Thunderstruck"
+    },
+    {
+     "id": "pAgnJDJN4VA",
+     "artist": "AC/DC",
+     "title": "Back In Black"
+    },
+    {
+     "id": "l482T0yNkeo",
+     "artist": "AC/DC",
+     "title": "Highway to Hell"
+    },
+    {
+     "id": "1w7OgIMMRc4",
+     "artist": "Guns N' Roses",
+     "title": "Sweet Child O' Mine"
+    },
+    {
+     "id": "o1tj2zJ2Wvg",
+     "artist": "Guns N' Roses",
+     "title": "Welcome To The Jungle"
+    },
+    {
+     "id": "8SbUC-UaAxE",
+     "artist": "Guns N' Roses",
+     "title": "November Rain"
+    },
+    {
+     "id": "Rbm6GXllBiw",
+     "artist": "Guns N' Roses",
+     "title": "Paradise City"
+    },
+    {
+     "id": "SwYN7mTi6HM",
+     "artist": "Van Halen",
+     "title": "Jump"
+    },
+    {
+     "id": "fuKDBPw8wQA",
+     "artist": "Van Halen",
+     "title": "Panama"
+    },
+    {
+     "id": "6M4_Ommfvv0",
+     "artist": "Van Halen",
+     "title": "Hot For Teacher"
+    },
+    {
+     "id": "i5txwFv-zYM",
+     "artist": "Van Halen",
+     "title": "Runnin' With The Devil"
+    },
+    {
+     "id": "9X6e7uctAww",
+     "artist": "Van Halen",
+     "title": "You Really Got Me"
+    },
+    {
+     "id": "ojNrj-sWfpk",
+     "artist": "Van Halen",
+     "title": "Unchained"
+    },
+    {
+     "id": "gU7d2EHV_OQ",
+     "artist": "Van Halen",
+     "title": "Right Now"
+    },
+    {
+     "id": "OOjm4I7LRgY",
+     "artist": "Van Halen",
+     "title": "Jamie's Cryin'"
+    },
+    {
+     "id": "llfjDUB66Z4",
+     "artist": "Van Halen",
+     "title": "Dance The Night Away"
+    },
+    {
+     "id": "FWQRDI7mTyw",
+     "artist": "Van Halen",
+     "title": "(Oh) Pretty Woman"
+    },
+    {
+     "id": "IONcKbWeyQM",
+     "artist": "Van Halen",
+     "title": "Why Can't This Be Love"
+    },
+    {
+     "id": "YLYEWMOTETo",
+     "artist": "Van Halen",
+     "title": "Dreams"
+    },
+    {
+     "id": "xs7v7qEyldY",
+     "artist": "Van Halen",
+     "title": "Best Of Both Worlds (live)"
+    },
+    {
+     "id": "g9pYywCZrXc",
+     "artist": "Van Halen",
+     "title": "Summer Nights (live)"
+    },
+    {
+     "id": "1uF5xMhfp1c",
+     "artist": "Van Halen",
+     "title": "Poundcake"
+    },
+    {
+     "id": "JG0H4Zp9oqw",
+     "artist": "Van Halen",
+     "title": "Top Of The World"
+    },
+    {
+     "id": "oy_4No7h2Vg",
+     "artist": "Van Halen",
+     "title": "Runaround"
+    },
+    {
+     "id": "_Kh_AGh3Gqs",
+     "artist": "Van Halen",
+     "title": "Can't Stop Lovin' You"
+    },
+    {
+     "id": "Br7v0Av6rok",
+     "artist": "Van Halen",
+     "title": "Humans Being"
+    },
+    {
+     "id": "lDK9QqIzhwk",
+     "artist": "Bon Jovi",
+     "title": "Livin' On A Prayer"
+    },
+    {
+     "id": "vx2u5uUu3DE",
+     "artist": "Bon Jovi",
+     "title": "It's My Life"
+    },
+    {
+     "id": "KrZHPOeOxQQ",
+     "artist": "Bon Jovi",
+     "title": "You Give Love A Bad Name"
+    },
+    {
+     "id": "SRvCvsRp5ho",
+     "artist": "Bon Jovi",
+     "title": "Wanted Dead Or Alive"
+    },
+    {
+     "id": "9BMwcO6_hyA",
+     "artist": "Bon Jovi",
+     "title": "Always"
+    },
+    {
+     "id": "NvR60Wg9R7Q",
+     "artist": "Bon Jovi",
+     "title": "Bed Of Roses"
+    },
+    {
+     "id": "h3Yrhv33Zb8",
+     "artist": "Aerosmith",
+     "title": "Love In An Elevator"
+    },
+    {
+     "id": "RqQn2ADZE1A",
+     "artist": "Aerosmith",
+     "title": "Janie's Got A Gun"
+    },
+    {
+     "id": "nf0oXY4nDxE",
+     "artist": "Aerosmith",
+     "title": "Dude (Looks Like A Lady)"
+    },
+    {
+     "id": "7nqcL0mjMjw",
+     "artist": "Aerosmith",
+     "title": "Livin' On The Edge"
+    },
+    {
+     "id": "JkK8g6FMEXE",
+     "artist": "Aerosmith",
+     "title": "I Don't Want to Miss a Thing"
+    },
+    {
+     "id": "NMNgbISmF4I",
+     "artist": "Aerosmith",
+     "title": "Crazy"
+    },
+    {
+     "id": "qfNmyxV2Ncw",
+     "artist": "Aerosmith",
+     "title": "Cryin'"
+    },
+    {
+     "id": "4B_UYYPb-Gk",
+     "artist": "Run-DMC and Aerosmith",
+     "title": "Walk This Way"
+    },
+    {
+     "id": "Lo2qQmj0_h4",
+     "artist": "AC/DC",
+     "title": "You Shook Me All Night Long"
+    },
+    {
+     "id": "etAIpkdhU9Q",
+     "artist": "AC/DC",
+     "title": "Hells Bells"
+    },
+    {
+     "id": "PiZHNw1MtzI",
+     "artist": "AC/DC",
+     "title": "Who Made Who"
+    },
+    {
+     "id": "nLsXJitaiVo",
+     "artist": "AC/DC",
+     "title": "Big Gun"
+    },
+    {
+     "id": "ErvgV4P6Fzc",
+     "artist": "Guns N' Roses",
+     "title": "Patience"
+    },
+    {
+     "id": "zRIbf6JqkNc",
+     "artist": "Guns N' Roses",
+     "title": "Don't Cry"
+    },
+    {
+     "id": "6D9vAItORgE",
+     "artist": "Guns N' Roses",
+     "title": "Live And Let Die"
+    },
+    {
+     "id": "atxUuldUcfI",
+     "artist": "Journey",
+     "title": "Any Way You Want It"
+    },
+    {
+     "id": "LatorN4P9aA",
+     "artist": "Journey",
+     "title": "Separate Ways (Worlds Apart)"
+    },
+    {
+     "id": "VcjzHMhBtf0",
+     "artist": "Journey",
+     "title": "Don't Stop Believin'"
+    },
+    {
+     "id": "9jK-NcRmVcw",
+     "artist": "Europe",
+     "title": "The Final Countdown"
+    },
+    {
+     "id": "WyF8RHM1OCg",
+     "artist": "Whitesnake",
+     "title": "Here I Go Again"
+    },
+    {
+     "id": "GOJk0HW_hJw",
+     "artist": "Whitesnake",
+     "title": "Is This Love"
+    },
+    {
+     "id": "swPt9HBRXuE",
+     "artist": "Whitesnake",
+     "title": "Still of the Night"
+    },
+    {
+     "id": "UCxgbOBVSfM",
+     "artist": "Scorpions",
+     "title": "Rock You Like A Hurricane"
+    },
+    {
+     "id": "n4RjJKxsamQ",
+     "artist": "Scorpions",
+     "title": "Wind Of Change"
+    },
+    {
+     "id": "7pOr3dBFAeY",
+     "artist": "Scorpions",
+     "title": "Still Loving You"
+    },
+    {
+     "id": "Ae829mFAGGE",
+     "artist": "ZZ Top",
+     "title": "Gimme All Your Lovin'"
+    },
+    {
+     "id": "7wRHBLwpASw",
+     "artist": "ZZ Top",
+     "title": "Sharp Dressed Man"
+    },
+    {
+     "id": "CmXWkMlKFkI",
+     "artist": "Mötley Crüe",
+     "title": "Kickstart My Heart"
+    },
+    {
+     "id": "Gmrh42foUsg",
+     "artist": "Mötley Crüe",
+     "title": "Home Sweet Home"
+    },
+    {
+     "id": "d2XdmyBtCRQ",
+     "artist": "Mötley Crüe",
+     "title": "Girls Girls Girls"
+    },
+    {
+     "id": "Qq4j1LtCdww",
+     "artist": "Alice Cooper",
+     "title": "Poison"
+    },
+    {
+     "id": "XcAl93uEYUA",
+     "artist": "Alice Cooper",
+     "title": "Hey Stoopid"
+    },
+    {
+     "id": "4xmckWVPRaI",
+     "artist": "Twisted Sister",
+     "title": "We're Not Gonna Take It"
+    },
+    {
+     "id": "SRwrg0db_zY",
+     "artist": "Twisted Sister",
+     "title": "I Wanna Rock"
+    },
+    {
+     "id": "BlRS7j8lK24",
+     "artist": "KISS",
+     "title": "Crazy Crazy Nights"
+    },
+    {
+     "id": "ZhIsAZO5gl0",
+     "artist": "KISS",
+     "title": "I Was Made For Lovin' You"
+    },
+    {
+     "id": "Ff9efKdyz84",
+     "artist": "KISS",
+     "title": "Rock And Roll All Nite"
+    },
+    {
+     "id": "VdphvuyaV_I",
+     "artist": "Billy Idol",
+     "title": "Rebel Yell"
+    },
+    {
+     "id": "AAZQaYKZMTI",
+     "artist": "Billy Idol",
+     "title": "White Wedding"
+    },
+    {
+     "id": "FG1NrQYXjLU",
+     "artist": "Billy Idol",
+     "title": "Dancing With Myself"
+    },
+    {
+     "id": "9OFpfTd0EIs",
+     "artist": "Billy Idol",
+     "title": "Eyes Without A Face"
+    },
+    {
+     "id": "NCZuYS-9qaw",
+     "artist": "Billy Idol",
+     "title": "Cradle Of Love"
+    },
+    {
+     "id": "dw1oM7LBbxE",
+     "artist": "Billy Idol",
+     "title": "Flesh For Fantasy"
+    },
+    {
+     "id": "0UIB9Y4OFPs",
+     "artist": "Def Leppard",
+     "title": "Pour Some Sugar On Me"
+    },
+    {
+     "id": "ecFPU--vvf0",
+     "artist": "Def Leppard",
+     "title": "Animal"
+    },
+    {
+     "id": "jaiaaar88EM",
+     "artist": "Def Leppard",
+     "title": "Hysteria"
+    },
+    {
+     "id": "urNFQw8VIvA",
+     "artist": "Def Leppard",
+     "title": "Armageddon It"
+    },
+    {
+     "id": "1F_1JTvG_Eg",
+     "artist": "Def Leppard",
+     "title": "Photograph"
+    },
+    {
+     "id": "BO1Nae_EBvQ",
+     "artist": "Def Leppard",
+     "title": "Let's Get Rocked"
+    },
+    {
+     "id": "W4XiSFyYRE8",
+     "artist": "Def Leppard",
+     "title": "Love Bites"
+    },
+    {
+     "id": "VWg_g7-sIn0",
+     "artist": "Def Leppard",
+     "title": "Rocket"
+    },
+    {
+     "id": "d7ew_jIxLa8",
+     "artist": "Def Leppard",
+     "title": "When Love & Hate Collide"
+    },
+    {
+     "id": "L397TWLwrUU",
+     "artist": "Judas Priest",
+     "title": "Breaking The Law"
+    },
+    {
+     "id": "nM__lPTWThU",
+     "artist": "Judas Priest",
+     "title": "Painkiller"
+    },
+    {
+     "id": "gEeJbXcxy1k",
+     "artist": "Judas Priest",
+     "title": "Living After Midnight"
+    },
+    {
+     "id": "WtuoFv4dcwM",
+     "artist": "Judas Priest",
+     "title": "You've Got Another Thing Coming"
+    },
+    {
+     "id": "JhY9GOhFwN4",
+     "artist": "Judas Priest",
+     "title": "Turbo Lover"
     }
    ]
   },
@@ -5587,6 +7127,246 @@
    ]
   },
   {
+   "name": "Linkin Park",
+   "videos": [
+    {
+     "id": "eVTXPUF4Oz4",
+     "artist": "Linkin Park",
+     "title": "In The End"
+    },
+    {
+     "id": "kXYiU_JCYtU",
+     "artist": "Linkin Park",
+     "title": "Numb"
+    },
+    {
+     "id": "Gd9OhYroLN0",
+     "artist": "Linkin Park",
+     "title": "Crawling"
+    },
+    {
+     "id": "4qlCC1GOwFw",
+     "artist": "Linkin Park",
+     "title": "One Step Closer"
+    },
+    {
+     "id": "LYU-8IFcDPw",
+     "artist": "Linkin Park",
+     "title": "Faint"
+    },
+    {
+     "id": "zsCD5XCu6CM",
+     "artist": "Linkin Park",
+     "title": "Somewhere I Belong"
+    },
+    {
+     "id": "v2H4l9RpkwM",
+     "artist": "Linkin Park",
+     "title": "Breaking the Habit"
+    },
+    {
+     "id": "vjVkXlxsO8Q",
+     "artist": "Linkin Park",
+     "title": "Papercut"
+    },
+    {
+     "id": "YLHpvjrFpe0",
+     "artist": "Linkin Park",
+     "title": "From The Inside"
+    },
+    {
+     "id": "GgxcvmkPD-I",
+     "artist": "Linkin Park",
+     "title": "Points Of Authority remix (Pts.Of.Athrty)"
+    },
+    {
+     "id": "DLlF2FMv968",
+     "artist": "Linkin Park and Jay-Z",
+     "title": "Numb / Encore"
+    },
+    {
+     "id": "n1PCW0C1aiM",
+     "artist": "Linkin Park",
+     "title": "Shadow Of The Day"
+    },
+    {
+     "id": "OnuuYcqhzCE",
+     "artist": "Linkin Park",
+     "title": "Bleed It Out"
+    },
+    {
+     "id": "8sgycukafqQ",
+     "artist": "Linkin Park",
+     "title": "What I've Done"
+    },
+    {
+     "id": "yZIummTz9mM",
+     "artist": "Linkin Park",
+     "title": "Leave Out All The Rest"
+    },
+    {
+     "id": "ysSxxIqKNN0",
+     "artist": "Linkin Park",
+     "title": "New Divide"
+    },
+    {
+     "id": "5qF_qbaWt3Q",
+     "artist": "Linkin Park",
+     "title": "Waiting For The End"
+    },
+    {
+     "id": "ScNNfyq3d_w",
+     "artist": "Linkin Park",
+     "title": "Castle Of Glass"
+    },
+    {
+     "id": "dxytyRy-O1k",
+     "artist": "Linkin Park",
+     "title": "Burn It Down"
+    },
+    {
+     "id": "51iquRYKPbs",
+     "artist": "Linkin Park",
+     "title": "The Catalyst"
+    }
+   ]
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "videos": [
+    {
+     "id": "YlUKcNNmywk",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Californication"
+    },
+    {
+     "id": "mzJj5-lubeM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Scar Tissue"
+    },
+    {
+     "id": "JnfyjwChuNU",
+     "artist": "Red Hot Chili Peppers",
+     "title": "By The Way"
+    },
+    {
+     "id": "rn_YodiJO6k",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Otherside"
+    },
+    {
+     "id": "8DyziWtkfBw",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Can't Stop"
+    },
+    {
+     "id": "Sb5aq5HcS1A",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Dani California"
+    },
+    {
+     "id": "a9eNQZbjpJk",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Around The World"
+    },
+    {
+     "id": "0fcRa5Z6LmU",
+     "artist": "Red Hot Chili Peppers",
+     "title": "The Zephyr Song"
+    },
+    {
+     "id": "GLvohMXgcBo",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Under The Bridge"
+    },
+    {
+     "id": "Mr_uHJPUlO8",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Give It Away"
+    },
+    {
+     "id": "C6jElKMMOWM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Suck My Kiss"
+    },
+    {
+     "id": "iyu04pqC8lE",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Breaking The Girl"
+    },
+    {
+     "id": "0XcN12uVHeQ",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Soul To Squeeze"
+    },
+    {
+     "id": "vV8IAOojoAA",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Aeroplane"
+    },
+    {
+     "id": "0kT5w27YxyI",
+     "artist": "Red Hot Chili Peppers",
+     "title": "My Friends"
+    },
+    {
+     "id": "xmyuJZH3RAc",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Warped"
+    },
+    {
+     "id": "WkkKStRwokQ",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Coffee Shop"
+    },
+    {
+     "id": "11GYvfYjyV0",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Road Trippin'"
+    },
+    {
+     "id": "CoOibAstPJ4",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Universally Speaking"
+    },
+    {
+     "id": "TYYW_WwYHuM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Fortune Faded"
+    },
+    {
+     "id": "oDNcL1VP3rY",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Tell Me Baby"
+    },
+    {
+     "id": "v-nNksBWxNI",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Desecration Smile"
+    },
+    {
+     "id": "OM9uMJWtNww",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Hump de Bump"
+    },
+    {
+     "id": "RtBbinpK5XI",
+     "artist": "Red Hot Chili Peppers",
+     "title": "The Adventures of Rain Dance Maggie"
+    },
+    {
+     "id": "Q0oIoR9mLwc",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Dark Necessities"
+    },
+    {
+     "id": "OS8taasZl8k",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Black Summer"
+    }
+   ]
+  },
+  {
    "name": "Queen",
    "videos": [
     {
@@ -5803,6 +7583,136 @@
      "id": "EIfZXSXRsYI",
      "artist": "Queen",
      "title": "Thank God It's Christmas"
+    }
+   ]
+  },
+  {
+   "name": "Iron Maiden",
+   "videos": [
+    {
+     "id": "X4bgXH3sJ2Q",
+     "artist": "Iron Maiden",
+     "title": "The Trooper"
+    },
+    {
+     "id": "86URGgqONvA",
+     "artist": "Iron Maiden",
+     "title": "Run To The Hills"
+    },
+    {
+     "id": "WxnN05vOuSM",
+     "artist": "Iron Maiden",
+     "title": "The Number Of The Beast"
+    },
+    {
+     "id": "Ij99dud8-0A",
+     "artist": "Iron Maiden",
+     "title": "Wasted Years"
+    },
+    {
+     "id": "Xg9aQvjMS60",
+     "artist": "Iron Maiden",
+     "title": "Aces High"
+    },
+    {
+     "id": "9qbRHY1l0vc",
+     "artist": "Iron Maiden",
+     "title": "2 Minutes To Midnight"
+    },
+    {
+     "id": "p4w2BZXL6Ss",
+     "artist": "Iron Maiden",
+     "title": "Flight Of Icarus"
+    },
+    {
+     "id": "Kvqr366Op3k",
+     "artist": "Iron Maiden",
+     "title": "Can I Play With Madness"
+    },
+    {
+     "id": "-sQ3Af3DpeM",
+     "artist": "Iron Maiden",
+     "title": "The Wicker Man"
+    },
+    {
+     "id": "M6JpxDebokM",
+     "artist": "Iron Maiden",
+     "title": "The Evil That Men Do"
+    },
+    {
+     "id": "CTt1vk9nM9c",
+     "artist": "Iron Maiden",
+     "title": "Be Quick Or Be Dead"
+    },
+    {
+     "id": "m0J7XnbUN5o",
+     "artist": "Iron Maiden",
+     "title": "Bring Your Daughter To The Slaughter"
+    },
+    {
+     "id": "xPV4jlOlWjA",
+     "artist": "Iron Maiden",
+     "title": "Holy Smoke"
+    },
+    {
+     "id": "SbWeP7KkeCU",
+     "artist": "Iron Maiden",
+     "title": "Wasting Love"
+    },
+    {
+     "id": "fX5aMvCd7JE",
+     "artist": "Iron Maiden",
+     "title": "Wildest Dreams"
+    },
+    {
+     "id": "MhUUTvgjUFQ",
+     "artist": "Iron Maiden",
+     "title": "From Here To Eternity"
+    },
+    {
+     "id": "UJsl-bB7lmk",
+     "artist": "Iron Maiden",
+     "title": "Stranger In A Strange Land"
+    },
+    {
+     "id": "wAnVnp-eVYk",
+     "artist": "Iron Maiden",
+     "title": "Out Of The Silent Planet"
+    },
+    {
+     "id": "jvnfCfWnybY",
+     "artist": "Iron Maiden",
+     "title": "Different World"
+    },
+    {
+     "id": "3jkREP29170",
+     "artist": "Iron Maiden",
+     "title": "Women In Uniform"
+    },
+    {
+     "id": "u5UqJWRV55E",
+     "artist": "Iron Maiden",
+     "title": "Man On The Edge"
+    },
+    {
+     "id": "YbMGXXrF7ac",
+     "artist": "Iron Maiden",
+     "title": "Tailgunner"
+    },
+    {
+     "id": "E9yLBNa-iCQ",
+     "artist": "Iron Maiden",
+     "title": "Futureal"
+    },
+    {
+     "id": "s5Q_rbs9ul8",
+     "artist": "Iron Maiden",
+     "title": "The Clairvoyant"
+    },
+    {
+     "id": "FhBnW7bZHEE",
+     "artist": "Iron Maiden",
+     "title": "The Writing On The Wall"
     }
    ]
   },
