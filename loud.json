@@ -1,5 +1,856 @@
 {
+ "name": "Johnsons Loud House Hits",
  "channels": [
+  {
+   "name": "Late 90s to mid 2000s",
+   "videos": [
+    {
+     "id": "W3q8Od5qJio",
+     "artist": "Rammstein",
+     "title": "Du Hast"
+    },
+    {
+     "id": "StZcUAPRRac",
+     "artist": "Rammstein",
+     "title": "Sonne"
+    },
+    {
+     "id": "EOnSh3QlpbQ",
+     "artist": "Rammstein",
+     "title": "Ich Will"
+    },
+    {
+     "id": "0jgrCKhxE1s",
+     "artist": "DragonForce",
+     "title": "Through The Fire And Flames"
+    },
+    {
+     "id": "EqQuihD0hoI",
+     "artist": "Rob Zombie",
+     "title": "Dragula"
+    },
+    {
+     "id": "6fVE8kSM43I",
+     "artist": "Slipknot",
+     "title": "Duality"
+    },
+    {
+     "id": "OYjZK_6i37M",
+     "artist": "Godsmack",
+     "title": "I Stand Alone"
+    },
+    {
+     "id": "iPW9AbRMwFU",
+     "artist": "Killswitch Engage",
+     "title": "My Curse"
+    },
+    {
+     "id": "9sTQ0QdkN3Q",
+     "artist": "Bullet For My Valentine",
+     "title": "Tears Don't Fall"
+    },
+    {
+     "id": "IHS3qJdxefY",
+     "artist": "Avenged Sevenfold",
+     "title": "Bat Country"
+    },
+    {
+     "id": "PvF9PAxe5Ng",
+     "artist": "Metallica",
+     "title": "Fuel"
+    },
+    {
+     "id": "wsrvmNtWU4E",
+     "artist": "Metallica",
+     "title": "Whiskey In The Jar"
+    },
+    {
+     "id": "6ajl1ABdD8A",
+     "artist": "Metallica",
+     "title": "St. Anger"
+    },
+    {
+     "id": "RDN4awrpPQQ",
+     "artist": "Metallica",
+     "title": "The Memory Remains"
+    },
+    {
+     "id": "Rr8ljRgcJNM",
+     "artist": "Rammstein",
+     "title": "Amerika"
+    },
+    {
+     "id": "PBvwcH4XX6U",
+     "artist": "Rammstein",
+     "title": "Mein Teil"
+    },
+    {
+     "id": "ZkW-K5RQdzo",
+     "artist": "Rammstein",
+     "title": "Feuer Frei!"
+    },
+    {
+     "id": "x2rQzv8OWEY",
+     "artist": "Rammstein",
+     "title": "Engel"
+    },
+    {
+     "id": "YV4oYkIeGJc",
+     "artist": "Disturbed",
+     "title": "Land Of Confusion"
+    },
+    {
+     "id": "1M4ADcMn3dA",
+     "artist": "Rammstein",
+     "title": "Keine Lust"
+    },
+    {
+     "id": "qw2LU1yS7aw",
+     "artist": "Slipknot",
+     "title": "Before I Forget"
+    },
+    {
+     "id": "B1zCN0YhW1s",
+     "artist": "Slipknot",
+     "title": "Wait and Bleed"
+    },
+    {
+     "id": "CSvFpBOe8eY",
+     "artist": "System Of A Down",
+     "title": "Chop Suey!"
+    },
+    {
+     "id": "iywaBOMvYLI",
+     "artist": "System Of A Down",
+     "title": "Toxicity"
+    },
+    {
+     "id": "zUzd9KyIDrM",
+     "artist": "System Of A Down",
+     "title": "B.Y.O.B."
+    },
+    {
+     "id": "L-iepu3EtyE",
+     "artist": "System Of A Down",
+     "title": "Aerials"
+    },
+    {
+     "id": "eVTXPUF4Oz4",
+     "artist": "Linkin Park",
+     "title": "In The End"
+    },
+    {
+     "id": "kXYiU_JCYtU",
+     "artist": "Linkin Park",
+     "title": "Numb"
+    },
+    {
+     "id": "Gd9OhYroLN0",
+     "artist": "Linkin Park",
+     "title": "Crawling"
+    },
+    {
+     "id": "4qlCC1GOwFw",
+     "artist": "Linkin Park",
+     "title": "One Step Closer"
+    },
+    {
+     "id": "LYU-8IFcDPw",
+     "artist": "Linkin Park",
+     "title": "Faint"
+    },
+    {
+     "id": "ZpUYjpKg9KY",
+     "artist": "Limp Bizkit",
+     "title": "Break Stuff"
+    },
+    {
+     "id": "RYnFIRc0k6E",
+     "artist": "Limp Bizkit",
+     "title": "Rollin' (Air Raid Vehicle)"
+    },
+    {
+     "id": "jRGrNDV2mKc",
+     "artist": "Korn",
+     "title": "Freak On A Leash"
+    },
+    {
+     "id": "j0lSpNtjPM8",
+     "artist": "Papa Roach",
+     "title": "Last Resort"
+    },
+    {
+     "id": "09LTT0xwdfw",
+     "artist": "Disturbed",
+     "title": "Down With The Sickness"
+    },
+    {
+     "id": "XOzs1FehYOA",
+     "artist": "Deftones",
+     "title": "My Own Summer"
+    },
+    {
+     "id": "WPpDyIJdasg",
+     "artist": "Deftones",
+     "title": "Change (In The House Of Flies)"
+    },
+    {
+     "id": "CDl9ZMfj6aE",
+     "artist": "Alien Ant Farm",
+     "title": "Smooth Criminal"
+    },
+    {
+     "id": "04F4xlWSFh0",
+     "artist": "Drowning Pool",
+     "title": "Bodies"
+    },
+    {
+     "id": "3YxaaGgTQYM",
+     "artist": "Evanescence",
+     "title": "Bring Me To Life"
+    },
+    {
+     "id": "CdhqVtpR2ts",
+     "artist": "Evanescence",
+     "title": "Going Under"
+    },
+    {
+     "id": "JTMVOzPPtiw",
+     "artist": "Limp Bizkit",
+     "title": "Nookie"
+    },
+    {
+     "id": "2s3iGpDqQpQ",
+     "artist": "Korn",
+     "title": "Falling Away From Me"
+    },
+    {
+     "id": "zsCD5XCu6CM",
+     "artist": "Linkin Park",
+     "title": "Somewhere I Belong"
+    },
+    {
+     "id": "v2H4l9RpkwM",
+     "artist": "Linkin Park",
+     "title": "Breaking the Habit"
+    },
+    {
+     "id": "vjVkXlxsO8Q",
+     "artist": "Linkin Park",
+     "title": "Papercut"
+    },
+    {
+     "id": "YLHpvjrFpe0",
+     "artist": "Linkin Park",
+     "title": "From The Inside"
+    },
+    {
+     "id": "6FEDrU85FLE",
+     "artist": "Crazy Town",
+     "title": "Butterfly"
+    },
+    {
+     "id": "HTvu1Yr3Ohk",
+     "artist": "Trapt",
+     "title": "Headstrong"
+    },
+    {
+     "id": "ZPUZwriSX4M",
+     "artist": "Slipknot",
+     "title": "Spit It Out"
+    },
+    {
+     "id": "LvetJ9U_tVY",
+     "artist": "Slipknot",
+     "title": "Vermilion Pt. 2"
+    },
+    {
+     "id": "LoheCz4t2xc",
+     "artist": "System Of A Down",
+     "title": "Hypnotize"
+    },
+    {
+     "id": "ENBv2i88g6Y",
+     "artist": "System Of A Down",
+     "title": "Question!"
+    },
+    {
+     "id": "DnGdoEa1tPg",
+     "artist": "System Of A Down",
+     "title": "Lonely Day"
+    },
+    {
+     "id": "5anLPw0Efmo",
+     "artist": "Evanescence",
+     "title": "My Immortal"
+    },
+    {
+     "id": "jhC1pI76Rqo",
+     "artist": "Evanescence",
+     "title": "Everybody's Fool"
+    },
+    {
+     "id": "KvknOXGPzCQ",
+     "artist": "Deftones",
+     "title": "Be Quiet And Drive (Far Away)"
+    },
+    {
+     "id": "EDKwCvD56kw",
+     "artist": "P.O.D.",
+     "title": "Youth of the Nation"
+    },
+    {
+     "id": "ce2KN06dS7c",
+     "artist": "P.O.D.",
+     "title": "Alive"
+    },
+    {
+     "id": "YIqbdnaPcT8",
+     "artist": "Mudvayne",
+     "title": "Dig"
+    },
+    {
+     "id": "PJGpsL_XYQI",
+     "artist": "Evanescence",
+     "title": "Lithium"
+    },
+    {
+     "id": "Ee_uujKuJMI",
+     "artist": "Green Day",
+     "title": "American Idiot"
+    },
+    {
+     "id": "A1OqtIqzScI",
+     "artist": "Green Day",
+     "title": "Holiday"
+    },
+    {
+     "id": "Soa3gO7tL-c",
+     "artist": "Green Day",
+     "title": "Boulevard Of Broken Dreams"
+    },
+    {
+     "id": "9Ht5RZpzPqw",
+     "artist": "blink-182",
+     "title": "All The Small Things"
+    },
+    {
+     "id": "K7l5ZeVVoCA",
+     "artist": "blink-182",
+     "title": "What's My Age Again?"
+    },
+    {
+     "id": "vVy9Lgpg1m8",
+     "artist": "blink-182",
+     "title": "First Date"
+    },
+    {
+     "id": "QtTR-_Klcq8",
+     "artist": "The Offspring",
+     "title": "Pretty Fly (For A White Guy)"
+    },
+    {
+     "id": "CMX2lPum_pg",
+     "artist": "Sum 41",
+     "title": "Fat Lip"
+    },
+    {
+     "id": "emGri7i8Y2Y",
+     "artist": "Sum 41",
+     "title": "In Too Deep"
+    },
+    {
+     "id": "qO-mSLxih-c",
+     "artist": "Sum 41",
+     "title": "Still Waiting"
+    },
+    {
+     "id": "RRKJiM9Njr8",
+     "artist": "My Chemical Romance",
+     "title": "Welcome To The Black Parade"
+    },
+    {
+     "id": "UCCyoocDxBA",
+     "artist": "My Chemical Romance",
+     "title": "Helena"
+    },
+    {
+     "id": "dhZTNgAs4Fc",
+     "artist": "My Chemical Romance",
+     "title": "I'm Not Okay (I Promise)"
+    },
+    {
+     "id": "k6EQAOmJrbw",
+     "artist": "My Chemical Romance",
+     "title": "Teenagers"
+    },
+    {
+     "id": "8bbTtPL1jRs",
+     "artist": "My Chemical Romance",
+     "title": "Famous Last Words"
+    },
+    {
+     "id": "uhG-vLZrb-g",
+     "artist": "Fall Out Boy",
+     "title": "Sugar, We're Goin Down"
+    },
+    {
+     "id": "C6MOKXm8x50",
+     "artist": "Fall Out Boy",
+     "title": "Dance, Dance"
+    },
+    {
+     "id": "vc6vs-l5dkc",
+     "artist": "Panic! At The Disco",
+     "title": "I Write Sins Not Tragedies"
+    },
+    {
+     "id": "oKsxPW6i3pM",
+     "artist": "Jimmy Eat World",
+     "title": "The Middle"
+    },
+    {
+     "id": "FC3y9llDXuM",
+     "artist": "Wheatus",
+     "title": "Teenage Dirtbag"
+    },
+    {
+     "id": "NU9JoFKlaZ0",
+     "artist": "Green Day",
+     "title": "Wake Me Up When September Ends"
+    },
+    {
+     "id": "CnQ8N1KacJc",
+     "artist": "Green Day",
+     "title": "Good Riddance (Time of Your Life)"
+    },
+    {
+     "id": "s1tAYmMjLdY",
+     "artist": "blink-182",
+     "title": "I Miss You"
+    },
+    {
+     "id": "z7hhDINyBP0",
+     "artist": "blink-182",
+     "title": "The Rock Show"
+    },
+    {
+     "id": "sT0g16_LQaQ",
+     "artist": "blink-182",
+     "title": "Dammit"
+    },
+    {
+     "id": "2MRdtXWcgIw",
+     "artist": "blink-182",
+     "title": "Adam's Song"
+    },
+    {
+     "id": "k1BFHYtZlAU",
+     "artist": "blink-182",
+     "title": "Stay Together For The Kids"
+    },
+    {
+     "id": "LH-i8IvYIcg",
+     "artist": "The Offspring",
+     "title": "Why Don't You Get A Job?"
+    },
+    {
+     "id": "7iNbnineUCI",
+     "artist": "The Offspring",
+     "title": "The Kids Aren't Alright"
+    },
+    {
+     "id": "K38xNqZvBJI",
+     "artist": "Bowling For Soup",
+     "title": "1985"
+    },
+    {
+     "id": "X9fLbfzCqWw",
+     "artist": "Yellowcard",
+     "title": "Ocean Avenue"
+    },
+    {
+     "id": "xat1GVnl8-k",
+     "artist": "Bloodhound Gang",
+     "title": "The Bad Touch"
+    },
+    {
+     "id": "TIy3n2b7V9k",
+     "artist": "Avril Lavigne",
+     "title": "Sk8er Boi"
+    },
+    {
+     "id": "5NPBIwQyPWE",
+     "artist": "Avril Lavigne",
+     "title": "Complicated"
+    },
+    {
+     "id": "y-jC3H_8Dk4",
+     "artist": "Good Charlotte",
+     "title": "Lifestyles of the Rich & Famous"
+    },
+    {
+     "id": "desJKYvdq9A",
+     "artist": "Good Charlotte",
+     "title": "The Anthem"
+    },
+    {
+     "id": "r0U0AlLVqpk",
+     "artist": "Simple Plan",
+     "title": "Welcome To My Life"
+    },
+    {
+     "id": "_GOR5gvQwDI",
+     "artist": "Simple Plan",
+     "title": "I'm Just A Kid"
+    },
+    {
+     "id": "RUi54JTgL5s",
+     "artist": "Simple Plan",
+     "title": "Perfect"
+    },
+    {
+     "id": "gPDcwjJ8pLg",
+     "artist": "The All-American Rejects",
+     "title": "Dirty Little Secret"
+    },
+    {
+     "id": "KtypSRcwIhA",
+     "artist": "The All-American Rejects",
+     "title": "Swing, Swing"
+    },
+    {
+     "id": "XleOkGsYgO8",
+     "artist": "The All-American Rejects",
+     "title": "Move Along"
+    },
+    {
+     "id": "1Yzu-4kJg6g",
+     "artist": "AFI",
+     "title": "Girl's Not Grey"
+    },
+    {
+     "id": "YU4hhNKsPog",
+     "artist": "AFI",
+     "title": "Miss Murder"
+    },
+    {
+     "id": "VGRxmYXi4Io",
+     "artist": "Bowling For Soup",
+     "title": "Girl All The Bad Guys Want"
+    },
+    {
+     "id": "jrxI_euTX4A",
+     "artist": "Bowling For Soup",
+     "title": "High School Never Ends"
+    },
+    {
+     "id": "UNbOr0ylYZk",
+     "artist": "Bowling For Soup",
+     "title": "Almost"
+    },
+    {
+     "id": "QfcLcDBII78",
+     "artist": "New Found Glory",
+     "title": "My Friends Over You"
+    },
+    {
+     "id": "sc5iTNVEOAg",
+     "artist": "Lit",
+     "title": "My Own Worst Enemy"
+    },
+    {
+     "id": "4ldjbjwim4k",
+     "artist": "Taking Back Sunday",
+     "title": "MakeDamnSure"
+    },
+    {
+     "id": "l9WKZpC9UbU",
+     "artist": "Story Of The Year",
+     "title": "Until The Day I Die"
+    },
+    {
+     "id": "eBG7P-K-r1Y",
+     "artist": "Foo Fighters",
+     "title": "Everlong"
+    },
+    {
+     "id": "h_L4Rixya64",
+     "artist": "Foo Fighters",
+     "title": "Best Of You"
+    },
+    {
+     "id": "1VQ_3sBZEm0",
+     "artist": "Foo Fighters",
+     "title": "Learn To Fly"
+    },
+    {
+     "id": "3dm_5qWWDV8",
+     "artist": "Muse",
+     "title": "Hysteria"
+    },
+    {
+     "id": "dbB-mICjkQM",
+     "artist": "Muse",
+     "title": "Plug In Baby"
+    },
+    {
+     "id": "Xsp3_a-PMTw",
+     "artist": "Muse",
+     "title": "Supermassive Black Hole"
+    },
+    {
+     "id": "s88r_q7oufE",
+     "artist": "Queens Of The Stone Age",
+     "title": "No One Knows"
+    },
+    {
+     "id": "DcHKOC64KnE",
+     "artist": "Queens Of The Stone Age",
+     "title": "Go With The Flow"
+    },
+    {
+     "id": "7QU1nvuxaMA",
+     "artist": "Audioslave",
+     "title": "Like a Stone"
+    },
+    {
+     "id": "xQ04WbgI9rg",
+     "artist": "Foo Fighters",
+     "title": "All My Life"
+    },
+    {
+     "id": "rhzmNRtIp8k",
+     "artist": "Foo Fighters",
+     "title": "Times Like These"
+    },
+    {
+     "id": "I7rCNiiNPxA",
+     "artist": "Foo Fighters",
+     "title": "Monkey Wrench"
+    },
+    {
+     "id": "EqWRaAF6_WY",
+     "artist": "Foo Fighters",
+     "title": "My Hero"
+    },
+    {
+     "id": "gGdGFtwCNBE",
+     "artist": "The Killers",
+     "title": "Mr. Brightside"
+    },
+    {
+     "id": "Y5fBdpreJiU",
+     "artist": "The Killers",
+     "title": "Somebody Told Me"
+    },
+    {
+     "id": "ff0oWESdmH0",
+     "artist": "The Killers",
+     "title": "When You Were Young"
+    },
+    {
+     "id": "GhCXAiNz9Jo",
+     "artist": "Franz Ferdinand",
+     "title": "Take Me Out"
+    },
+    {
+     "id": "hamKl-su8PE",
+     "artist": "Kaiser Chiefs",
+     "title": "I Predict A Riot"
+    },
+    {
+     "id": "pK7egZaT3hs",
+     "artist": "Arctic Monkeys",
+     "title": "I Bet You Look Good On The Dancefloor"
+    },
+    {
+     "id": "EqkBRVukQmE",
+     "artist": "Arctic Monkeys",
+     "title": "When The Sun Goes Down"
+    },
+    {
+     "id": "Uz1Jwyxd4tE",
+     "artist": "The Hives",
+     "title": "Hate to Say I Told You So"
+    },
+    {
+     "id": "0J2QdDbelmY",
+     "artist": "The White Stripes",
+     "title": "Seven Nation Army"
+    },
+    {
+     "id": "fTH71AAxXmM",
+     "artist": "The White Stripes",
+     "title": "Fell In Love With A Girl"
+    },
+    {
+     "id": "TOypSnKFHrE",
+     "artist": "The Strokes",
+     "title": "Last Nite"
+    },
+    {
+     "id": "b8-tXG8KrWs",
+     "artist": "The Strokes",
+     "title": "Reptilia"
+    },
+    {
+     "id": "1cQh1ccqu8M",
+     "artist": "Nickelback",
+     "title": "How You Remind Me"
+    },
+    {
+     "id": "BB0DU4DoPP4",
+     "artist": "Nickelback",
+     "title": "Photograph"
+    },
+    {
+     "id": "DmeUuoxyt_E",
+     "artist": "Nickelback",
+     "title": "Rockstar"
+    },
+    {
+     "id": "fV4DiAyExN0",
+     "artist": "Hoobastank",
+     "title": "The Reason"
+    },
+    {
+     "id": "O-fyNgHdmLI",
+     "artist": "Creed",
+     "title": "My Sacrifice"
+    },
+    {
+     "id": "J16lInLZRms",
+     "artist": "Creed",
+     "title": "Higher"
+    },
+    {
+     "id": "xPU8OAjjS4k",
+     "artist": "3 Doors Down",
+     "title": "Kryptonite"
+    },
+    {
+     "id": "kPBzTxZQG5Q",
+     "artist": "3 Doors Down",
+     "title": "Here Without You"
+    },
+    {
+     "id": "hPC2Fp7IT7o",
+     "artist": "Seether",
+     "title": "Broken"
+    },
+    {
+     "id": "DWaB4PXCwFU",
+     "artist": "Breaking Benjamin",
+     "title": "The Diary of Jane"
+    },
+    {
+     "id": "d8ekz_CSBVg",
+     "artist": "Three Days Grace",
+     "title": "I Hate Everything About You"
+    },
+    {
+     "id": "xqds0B_meys",
+     "artist": "Three Days Grace",
+     "title": "Animal I Have Become"
+    },
+    {
+     "id": "lL2ZwXj1tXM",
+     "artist": "Three Days Grace",
+     "title": "Never Too Late"
+    },
+    {
+     "id": "O3dWBLoU--E",
+     "artist": "Hole",
+     "title": "Celebrity Skin"
+    },
+    {
+     "id": "YlUKcNNmywk",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Californication"
+    },
+    {
+     "id": "mzJj5-lubeM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Scar Tissue"
+    },
+    {
+     "id": "JnfyjwChuNU",
+     "artist": "Red Hot Chili Peppers",
+     "title": "By The Way"
+    },
+    {
+     "id": "rn_YodiJO6k",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Otherside"
+    },
+    {
+     "id": "8DyziWtkfBw",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Can't Stop"
+    },
+    {
+     "id": "Sb5aq5HcS1A",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Dani California"
+    },
+    {
+     "id": "a9eNQZbjpJk",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Around The World"
+    },
+    {
+     "id": "O2IuJPh6h_A",
+     "artist": "Muse",
+     "title": "Time Is Running Out"
+    },
+    {
+     "id": "G_sBOsh-vyI",
+     "artist": "Muse",
+     "title": "Knights Of Cydonia"
+    },
+    {
+     "id": "Pgum6OT_VH8",
+     "artist": "Muse",
+     "title": "Starlight"
+    },
+    {
+     "id": "BYE4CVhVkhw",
+     "artist": "Puddle Of Mudd",
+     "title": "She Hates Me"
+    },
+    {
+     "id": "xJJsoquu70o",
+     "artist": "Puddle Of Mudd",
+     "title": "Blurry"
+    },
+    {
+     "id": "o5mZsDLFyv4",
+     "artist": "Feeder",
+     "title": "Just A Day"
+    },
+    {
+     "id": "8295rOMvtQI",
+     "artist": "Incubus",
+     "title": "Wish You Were Here"
+    },
+    {
+     "id": "vVXIK1xCRpY",
+     "artist": "Audioslave",
+     "title": "Show Me How to Live"
+    },
+    {
+     "id": "tKjZuykKY1I",
+     "artist": "The Darkness",
+     "title": "I Believe In A Thing Called Love"
+    },
+    {
+     "id": "_lK4cX5xGiQ",
+     "artist": "Tenacious D",
+     "title": "Tribute"
+    }
+   ]
+  },
   {
    "name": "Metal",
    "videos": [
@@ -97,6 +948,76 @@
      "id": "5abamRO41fE",
      "artist": "Slipknot",
      "title": "Psychosocial"
+    },
+    {
+     "id": "OYjZK_6i37M",
+     "artist": "Godsmack",
+     "title": "I Stand Alone"
+    },
+    {
+     "id": "iPW9AbRMwFU",
+     "artist": "Killswitch Engage",
+     "title": "My Curse"
+    },
+    {
+     "id": "9sTQ0QdkN3Q",
+     "artist": "Bullet For My Valentine",
+     "title": "Tears Don't Fall"
+    },
+    {
+     "id": "IHS3qJdxefY",
+     "artist": "Avenged Sevenfold",
+     "title": "Bat Country"
+    },
+    {
+     "id": "PvF9PAxe5Ng",
+     "artist": "Metallica",
+     "title": "Fuel"
+    },
+    {
+     "id": "wsrvmNtWU4E",
+     "artist": "Metallica",
+     "title": "Whiskey In The Jar"
+    },
+    {
+     "id": "6ajl1ABdD8A",
+     "artist": "Metallica",
+     "title": "St. Anger"
+    },
+    {
+     "id": "RDN4awrpPQQ",
+     "artist": "Metallica",
+     "title": "The Memory Remains"
+    },
+    {
+     "id": "Rr8ljRgcJNM",
+     "artist": "Rammstein",
+     "title": "Amerika"
+    },
+    {
+     "id": "PBvwcH4XX6U",
+     "artist": "Rammstein",
+     "title": "Mein Teil"
+    },
+    {
+     "id": "ZkW-K5RQdzo",
+     "artist": "Rammstein",
+     "title": "Feuer Frei!"
+    },
+    {
+     "id": "x2rQzv8OWEY",
+     "artist": "Rammstein",
+     "title": "Engel"
+    },
+    {
+     "id": "YV4oYkIeGJc",
+     "artist": "Disturbed",
+     "title": "Land Of Confusion"
+    },
+    {
+     "id": "1M4ADcMn3dA",
+     "artist": "Rammstein",
+     "title": "Keine Lust"
     }
    ]
   },
@@ -212,6 +1133,116 @@
      "id": "CdhqVtpR2ts",
      "artist": "Evanescence",
      "title": "Going Under"
+    },
+    {
+     "id": "JTMVOzPPtiw",
+     "artist": "Limp Bizkit",
+     "title": "Nookie"
+    },
+    {
+     "id": "2s3iGpDqQpQ",
+     "artist": "Korn",
+     "title": "Falling Away From Me"
+    },
+    {
+     "id": "zsCD5XCu6CM",
+     "artist": "Linkin Park",
+     "title": "Somewhere I Belong"
+    },
+    {
+     "id": "v2H4l9RpkwM",
+     "artist": "Linkin Park",
+     "title": "Breaking the Habit"
+    },
+    {
+     "id": "8sgycukafqQ",
+     "artist": "Linkin Park",
+     "title": "What I've Done"
+    },
+    {
+     "id": "vjVkXlxsO8Q",
+     "artist": "Linkin Park",
+     "title": "Papercut"
+    },
+    {
+     "id": "OnuuYcqhzCE",
+     "artist": "Linkin Park",
+     "title": "Bleed It Out"
+    },
+    {
+     "id": "YLHpvjrFpe0",
+     "artist": "Linkin Park",
+     "title": "From The Inside"
+    },
+    {
+     "id": "6FEDrU85FLE",
+     "artist": "Crazy Town",
+     "title": "Butterfly"
+    },
+    {
+     "id": "HTvu1Yr3Ohk",
+     "artist": "Trapt",
+     "title": "Headstrong"
+    },
+    {
+     "id": "ZPUZwriSX4M",
+     "artist": "Slipknot",
+     "title": "Spit It Out"
+    },
+    {
+     "id": "LvetJ9U_tVY",
+     "artist": "Slipknot",
+     "title": "Vermilion Pt. 2"
+    },
+    {
+     "id": "LoheCz4t2xc",
+     "artist": "System Of A Down",
+     "title": "Hypnotize"
+    },
+    {
+     "id": "ENBv2i88g6Y",
+     "artist": "System Of A Down",
+     "title": "Question!"
+    },
+    {
+     "id": "DnGdoEa1tPg",
+     "artist": "System Of A Down",
+     "title": "Lonely Day"
+    },
+    {
+     "id": "5anLPw0Efmo",
+     "artist": "Evanescence",
+     "title": "My Immortal"
+    },
+    {
+     "id": "jhC1pI76Rqo",
+     "artist": "Evanescence",
+     "title": "Everybody's Fool"
+    },
+    {
+     "id": "KvknOXGPzCQ",
+     "artist": "Deftones",
+     "title": "Be Quiet And Drive (Far Away)"
+    },
+    {
+     "id": "EDKwCvD56kw",
+     "artist": "P.O.D.",
+     "title": "Youth of the Nation"
+    },
+    {
+     "id": "ce2KN06dS7c",
+     "artist": "P.O.D.",
+     "title": "Alive"
+    },
+    {
+     "id": "YIqbdnaPcT8",
+     "artist": "Mudvayne",
+     "title": "Dig"
+    },
+    {
+     "id": "PJGpsL_XYQI",
+     "artist": "Evanescence",
+     "title": "Lithium"
     }
    ]
   },
@@ -352,6 +1383,191 @@
      "id": "FC3y9llDXuM",
      "artist": "Wheatus",
      "title": "Teenage Dirtbag"
+    },
+    {
+     "id": "NU9JoFKlaZ0",
+     "artist": "Green Day",
+     "title": "Wake Me Up When September Ends"
+    },
+    {
+     "id": "CnQ8N1KacJc",
+     "artist": "Green Day",
+     "title": "Good Riddance (Time of Your Life)"
+    },
+    {
+     "id": "i8dh9gDzmz8",
+     "artist": "Green Day",
+     "title": "When I Come Around"
+    },
+    {
+     "id": "42BBdzzgPNM",
+     "artist": "Green Day",
+     "title": "Longview"
+    },
+    {
+     "id": "s1tAYmMjLdY",
+     "artist": "blink-182",
+     "title": "I Miss You"
+    },
+    {
+     "id": "z7hhDINyBP0",
+     "artist": "blink-182",
+     "title": "The Rock Show"
+    },
+    {
+     "id": "sT0g16_LQaQ",
+     "artist": "blink-182",
+     "title": "Dammit"
+    },
+    {
+     "id": "2MRdtXWcgIw",
+     "artist": "blink-182",
+     "title": "Adam's Song"
+    },
+    {
+     "id": "k1BFHYtZlAU",
+     "artist": "blink-182",
+     "title": "Stay Together For The Kids"
+    },
+    {
+     "id": "LH-i8IvYIcg",
+     "artist": "The Offspring",
+     "title": "Why Don't You Get A Job?"
+    },
+    {
+     "id": "7iNbnineUCI",
+     "artist": "The Offspring",
+     "title": "The Kids Aren't Alright"
+    },
+    {
+     "id": "1jOk8dk-qaU",
+     "artist": "The Offspring",
+     "title": "Come Out And Play"
+    },
+    {
+     "id": "Abrn8aVQ76Q",
+     "artist": "The Offspring",
+     "title": "Self Esteem"
+    },
+    {
+     "id": "K38xNqZvBJI",
+     "artist": "Bowling For Soup",
+     "title": "1985"
+    },
+    {
+     "id": "X9fLbfzCqWw",
+     "artist": "Yellowcard",
+     "title": "Ocean Avenue"
+    },
+    {
+     "id": "uxUATkpMQ8A",
+     "artist": "The All-American Rejects",
+     "title": "Gives You Hell"
+    },
+    {
+     "id": "xat1GVnl8-k",
+     "artist": "Bloodhound Gang",
+     "title": "The Bad Touch"
+    },
+    {
+     "id": "Adgx9wt63NY",
+     "artist": "Bloodhound Gang",
+     "title": "Fire Water Burn"
+    },
+    {
+     "id": "TIy3n2b7V9k",
+     "artist": "Avril Lavigne",
+     "title": "Sk8er Boi"
+    },
+    {
+     "id": "5NPBIwQyPWE",
+     "artist": "Avril Lavigne",
+     "title": "Complicated"
+    },
+    {
+     "id": "y-jC3H_8Dk4",
+     "artist": "Good Charlotte",
+     "title": "Lifestyles of the Rich & Famous"
+    },
+    {
+     "id": "desJKYvdq9A",
+     "artist": "Good Charlotte",
+     "title": "The Anthem"
+    },
+    {
+     "id": "r0U0AlLVqpk",
+     "artist": "Simple Plan",
+     "title": "Welcome To My Life"
+    },
+    {
+     "id": "_GOR5gvQwDI",
+     "artist": "Simple Plan",
+     "title": "I'm Just A Kid"
+    },
+    {
+     "id": "RUi54JTgL5s",
+     "artist": "Simple Plan",
+     "title": "Perfect"
+    },
+    {
+     "id": "gPDcwjJ8pLg",
+     "artist": "The All-American Rejects",
+     "title": "Dirty Little Secret"
+    },
+    {
+     "id": "KtypSRcwIhA",
+     "artist": "The All-American Rejects",
+     "title": "Swing, Swing"
+    },
+    {
+     "id": "XleOkGsYgO8",
+     "artist": "The All-American Rejects",
+     "title": "Move Along"
+    },
+    {
+     "id": "1Yzu-4kJg6g",
+     "artist": "AFI",
+     "title": "Girl's Not Grey"
+    },
+    {
+     "id": "YU4hhNKsPog",
+     "artist": "AFI",
+     "title": "Miss Murder"
+    },
+    {
+     "id": "VGRxmYXi4Io",
+     "artist": "Bowling For Soup",
+     "title": "Girl All The Bad Guys Want"
+    },
+    {
+     "id": "jrxI_euTX4A",
+     "artist": "Bowling For Soup",
+     "title": "High School Never Ends"
+    },
+    {
+     "id": "UNbOr0ylYZk",
+     "artist": "Bowling For Soup",
+     "title": "Almost"
+    },
+    {
+     "id": "QfcLcDBII78",
+     "artist": "New Found Glory",
+     "title": "My Friends Over You"
+    },
+    {
+     "id": "sc5iTNVEOAg",
+     "artist": "Lit",
+     "title": "My Own Worst Enemy"
+    },
+    {
+     "id": "4ldjbjwim4k",
+     "artist": "Taking Back Sunday",
+     "title": "MakeDamnSure"
+    },
+    {
+     "id": "l9WKZpC9UbU",
+     "artist": "Story Of The Year",
+     "title": "Until The Day I Die"
     }
    ]
   },
@@ -447,6 +1663,236 @@
      "id": "7QU1nvuxaMA",
      "artist": "Audioslave",
      "title": "Like a Stone"
+    },
+    {
+     "id": "xQ04WbgI9rg",
+     "artist": "Foo Fighters",
+     "title": "All My Life"
+    },
+    {
+     "id": "rhzmNRtIp8k",
+     "artist": "Foo Fighters",
+     "title": "Times Like These"
+    },
+    {
+     "id": "I7rCNiiNPxA",
+     "artist": "Foo Fighters",
+     "title": "Monkey Wrench"
+    },
+    {
+     "id": "EqWRaAF6_WY",
+     "artist": "Foo Fighters",
+     "title": "My Hero"
+    },
+    {
+     "id": "gGdGFtwCNBE",
+     "artist": "The Killers",
+     "title": "Mr. Brightside"
+    },
+    {
+     "id": "Y5fBdpreJiU",
+     "artist": "The Killers",
+     "title": "Somebody Told Me"
+    },
+    {
+     "id": "ff0oWESdmH0",
+     "artist": "The Killers",
+     "title": "When You Were Young"
+    },
+    {
+     "id": "GhCXAiNz9Jo",
+     "artist": "Franz Ferdinand",
+     "title": "Take Me Out"
+    },
+    {
+     "id": "hamKl-su8PE",
+     "artist": "Kaiser Chiefs",
+     "title": "I Predict A Riot"
+    },
+    {
+     "id": "qObzgUfCl28",
+     "artist": "Kaiser Chiefs",
+     "title": "Ruby"
+    },
+    {
+     "id": "pK7egZaT3hs",
+     "artist": "Arctic Monkeys",
+     "title": "I Bet You Look Good On The Dancefloor"
+    },
+    {
+     "id": "EqkBRVukQmE",
+     "artist": "Arctic Monkeys",
+     "title": "When The Sun Goes Down"
+    },
+    {
+     "id": "Uz1Jwyxd4tE",
+     "artist": "The Hives",
+     "title": "Hate to Say I Told You So"
+    },
+    {
+     "id": "0J2QdDbelmY",
+     "artist": "The White Stripes",
+     "title": "Seven Nation Army"
+    },
+    {
+     "id": "fTH71AAxXmM",
+     "artist": "The White Stripes",
+     "title": "Fell In Love With A Girl"
+    },
+    {
+     "id": "TOypSnKFHrE",
+     "artist": "The Strokes",
+     "title": "Last Nite"
+    },
+    {
+     "id": "b8-tXG8KrWs",
+     "artist": "The Strokes",
+     "title": "Reptilia"
+    },
+    {
+     "id": "1cQh1ccqu8M",
+     "artist": "Nickelback",
+     "title": "How You Remind Me"
+    },
+    {
+     "id": "BB0DU4DoPP4",
+     "artist": "Nickelback",
+     "title": "Photograph"
+    },
+    {
+     "id": "DmeUuoxyt_E",
+     "artist": "Nickelback",
+     "title": "Rockstar"
+    },
+    {
+     "id": "fV4DiAyExN0",
+     "artist": "Hoobastank",
+     "title": "The Reason"
+    },
+    {
+     "id": "O-fyNgHdmLI",
+     "artist": "Creed",
+     "title": "My Sacrifice"
+    },
+    {
+     "id": "J16lInLZRms",
+     "artist": "Creed",
+     "title": "Higher"
+    },
+    {
+     "id": "xPU8OAjjS4k",
+     "artist": "3 Doors Down",
+     "title": "Kryptonite"
+    },
+    {
+     "id": "kPBzTxZQG5Q",
+     "artist": "3 Doors Down",
+     "title": "Here Without You"
+    },
+    {
+     "id": "hPC2Fp7IT7o",
+     "artist": "Seether",
+     "title": "Broken"
+    },
+    {
+     "id": "DWaB4PXCwFU",
+     "artist": "Breaking Benjamin",
+     "title": "The Diary of Jane"
+    },
+    {
+     "id": "d8ekz_CSBVg",
+     "artist": "Three Days Grace",
+     "title": "I Hate Everything About You"
+    },
+    {
+     "id": "xqds0B_meys",
+     "artist": "Three Days Grace",
+     "title": "Animal I Have Become"
+    },
+    {
+     "id": "lL2ZwXj1tXM",
+     "artist": "Three Days Grace",
+     "title": "Never Too Late"
+    },
+    {
+     "id": "O3dWBLoU--E",
+     "artist": "Hole",
+     "title": "Celebrity Skin"
+    },
+    {
+     "id": "YlUKcNNmywk",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Californication"
+    },
+    {
+     "id": "mzJj5-lubeM",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Scar Tissue"
+    },
+    {
+     "id": "JnfyjwChuNU",
+     "artist": "Red Hot Chili Peppers",
+     "title": "By The Way"
+    },
+    {
+     "id": "rn_YodiJO6k",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Otherside"
+    },
+    {
+     "id": "8DyziWtkfBw",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Can't Stop"
+    },
+    {
+     "id": "Sb5aq5HcS1A",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Dani California"
+    },
+    {
+     "id": "a9eNQZbjpJk",
+     "artist": "Red Hot Chili Peppers",
+     "title": "Around The World"
+    },
+    {
+     "id": "O2IuJPh6h_A",
+     "artist": "Muse",
+     "title": "Time Is Running Out"
+    },
+    {
+     "id": "G_sBOsh-vyI",
+     "artist": "Muse",
+     "title": "Knights Of Cydonia"
+    },
+    {
+     "id": "Pgum6OT_VH8",
+     "artist": "Muse",
+     "title": "Starlight"
+    },
+    {
+     "id": "BYE4CVhVkhw",
+     "artist": "Puddle Of Mudd",
+     "title": "She Hates Me"
+    },
+    {
+     "id": "xJJsoquu70o",
+     "artist": "Puddle Of Mudd",
+     "title": "Blurry"
+    },
+    {
+     "id": "o5mZsDLFyv4",
+     "artist": "Feeder",
+     "title": "Just A Day"
+    },
+    {
+     "id": "8295rOMvtQI",
+     "artist": "Incubus",
+     "title": "Wish You Were Here"
+    },
+    {
+     "id": "vVXIK1xCRpY",
+     "artist": "Audioslave",
+     "title": "Show Me How to Live"
     }
    ]
   },
@@ -492,6 +1938,11 @@
      "id": "tKjZuykKY1I",
      "artist": "The Darkness",
      "title": "I Believe In A Thing Called Love"
+    },
+    {
+     "id": "_lK4cX5xGiQ",
+     "artist": "Tenacious D",
+     "title": "Tribute"
     }
    ]
   }
