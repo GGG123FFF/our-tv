@@ -8046,5 +8046,268 @@
     }
    ]
   }
+ ],
+ "seasonal": [
+  {
+   "name": "Halloween",
+   "month": 10,
+   "locked": [
+    "The vampires are asleep. Wake them before October and you're explaining it to them.",
+    "Still locked. The skeletons would let you in, but they haven't got the guts.",
+    "Nice try. The witch has the key, and she's gone out on her broom.",
+    "Knocking again? That's a trick. No treat until October.",
+    "The ghost says boo. He also says no."
+   ],
+   "videos": [
+    {
+     "id": "sOnqjkJTMaA",
+     "artist": "Michael Jackson",
+     "title": "Thriller"
+    },
+    {
+     "id": "Fe93CLbHjxQ",
+     "artist": "Ray Parker Jr.",
+     "title": "Ghostbusters"
+    },
+    {
+     "id": "7YvAYIJSSZY",
+     "artist": "Rockwell",
+     "title": "Somebody's Watching Me"
+    },
+    {
+     "id": "LplPi2CxNHI",
+     "artist": "Ozzy Osbourne",
+     "title": "Bark at the Moon"
+    },
+    {
+     "id": "BvsMPOfblfg",
+     "artist": "Rob Zombie",
+     "title": "Living Dead Girl"
+    },
+    {
+     "id": "VqoyKzgkqR4",
+     "artist": "Ghost",
+     "title": "Square Hammer"
+    },
+    {
+     "id": "7Gr63DiEUxw",
+     "artist": "Ghost",
+     "title": "Dance Macabre"
+    },
+    {
+     "id": "HJWFsZ_YUc4",
+     "artist": "Ramones",
+     "title": "Pet Sematary"
+    },
+    {
+     "id": "BGUWla4OVrY",
+     "artist": "Misfits",
+     "title": "Scream!"
+    },
+    {
+     "id": "NO2cHJmDkBg",
+     "artist": "Alice Cooper",
+     "title": "Feed My Frankenstein"
+    },
+    {
+     "id": "6Ejga4kJUts",
+     "artist": "The Cranberries",
+     "title": "Zombie"
+    },
+    {
+     "id": "lcOxhH8N3Bo",
+     "artist": "Bonnie Tyler",
+     "title": "Total Eclipse of the Heart"
+    },
+    {
+     "id": "6M6samPEMpM",
+     "artist": "Backstreet Boys",
+     "title": "Everybody (Backstreet's Back)"
+    },
+    {
+     "id": "rtL5oMyBHPs",
+     "artist": "MGMT",
+     "title": "Little Dark Age"
+    },
+    {
+     "id": "EqQuihD0hoI",
+     "artist": "Rob Zombie",
+     "title": "Dragula"
+    },
+    {
+     "id": "UCCyoocDxBA",
+     "artist": "My Chemical Romance",
+     "title": "Helena"
+    },
+    {
+     "id": "RRKJiM9Njr8",
+     "artist": "My Chemical Romance",
+     "title": "Welcome To The Black Parade"
+    },
+    {
+     "id": "CD-E-LDc384",
+     "artist": "Metallica",
+     "title": "Enter Sandman"
+    },
+    {
+     "id": "WxnN05vOuSM",
+     "artist": "Iron Maiden",
+     "title": "The Number Of The Beast"
+    },
+    {
+     "id": "94bGzWyHbu0",
+     "artist": "Avenged Sevenfold",
+     "title": "Nightmare"
+    },
+    {
+     "id": "xqds0B_meys",
+     "artist": "Three Days Grace",
+     "title": "Animal I Have Become"
+    },
+    {
+     "id": "jRGrNDV2mKc",
+     "artist": "Korn",
+     "title": "Freak On A Leash"
+    },
+    {
+     "id": "3QGMCSCFoKA",
+     "artist": "Meat Loaf",
+     "title": "Bat Out of Hell"
+    },
+    {
+     "id": "etAIpkdhU9Q",
+     "artist": "AC/DC",
+     "title": "Hells Bells"
+    },
+    {
+     "id": "l482T0yNkeo",
+     "artist": "AC/DC",
+     "title": "Highway to Hell"
+    },
+    {
+     "id": "3mbBbFH9fAg",
+     "artist": "Soundgarden",
+     "title": "Black Hole Sun"
+    },
+    {
+     "id": "Z7d44j9xXKo",
+     "artist": "Murderdolls",
+     "title": "Dead In Hollywood"
+    },
+    {
+     "id": "7bDg7n-chhU",
+     "artist": "Avenged Sevenfold",
+     "title": "Beast And The Harlot"
+    }
+   ]
+  },
+  {
+   "name": "Christmas",
+   "month": 12,
+   "locked": [
+    "Step away from the sleigh bells! Santa has put you on the watch list.",
+    "Still locked. The elves are on holiday and the reindeer have eaten the key.",
+    "Mariah Carey is still defrosting. Please don't put her in the microwave.",
+    "Asking again won't help. You've just moved one place down the nice list.",
+    "The turkey has asked us to keep this shut for as long as possible."
+   ],
+   "videos": [
+    {
+     "id": "PTslBTBl1X8",
+     "artist": "Slade",
+     "title": "Merry Xmas Everybody"
+    },
+    {
+     "id": "IJPc7esgvsA",
+     "artist": "Wizzard",
+     "title": "I Wish It Could Be Christmas Everyday"
+    },
+    {
+     "id": "lrVg1toMzuo",
+     "artist": "The Darkness",
+     "title": "Christmas Time (Don't Let The Bells End)"
+    },
+    {
+     "id": "E8gmARGvPlI",
+     "artist": "Wham!",
+     "title": "Last Christmas"
+    },
+    {
+     "id": "yXQViqx6GMY",
+     "artist": "Mariah Carey",
+     "title": "All I Want For Christmas Is You"
+    },
+    {
+     "id": "j9jbdgZidu8",
+     "artist": "The Pogues and Kirsty MacColl",
+     "title": "Fairytale Of New York"
+    },
+    {
+     "id": "ZeyHl1tQeaQ",
+     "artist": "Shakin' Stevens",
+     "title": "Merry Christmas Everyone"
+    },
+    {
+     "id": "KIhIBFPtnoc",
+     "artist": "Ramones",
+     "title": "Merry Christmas (I Don't Want To Fight Tonight)"
+    },
+    {
+     "id": "e41G840liu8",
+     "artist": "blink-182",
+     "title": "Not Another Christmas Song"
+    },
+    {
+     "id": "3LLl4IqXi6w",
+     "artist": "Green Day",
+     "title": "Xmas Time Of The Year"
+    },
+    {
+     "id": "94Ye-3C1FC8",
+     "artist": "Paul McCartney",
+     "title": "Wonderful Christmastime"
+    },
+    {
+     "id": "IbRtGMm96F8",
+     "artist": "Elton John",
+     "title": "Step Into Christmas"
+    },
+    {
+     "id": "CdrhhM3_RVU",
+     "artist": "Queen",
+     "title": "Thank God It's Christmas... Again!"
+    },
+    {
+     "id": "OR07r0ZMFb8",
+     "artist": "Run-DMC",
+     "title": "Christmas In Hollis"
+    },
+    {
+     "id": "cglLJJ0Czo8",
+     "artist": "The Killers",
+     "title": "Don't Shoot Me Santa"
+    },
+    {
+     "id": "z1rYmzQ8C9Q",
+     "artist": "Coldplay",
+     "title": "Christmas Lights"
+    },
+    {
+     "id": "nlR0MkrRklg",
+     "artist": "Ariana Grande",
+     "title": "Santa Tell Me"
+    },
+    {
+     "id": "yN4Uu0OlmTg",
+     "artist": "John Lennon",
+     "title": "Happy Xmas (War Is Over)"
+    },
+    {
+     "id": "EIfZXSXRsYI",
+     "artist": "Queen",
+     "title": "Thank God It's Christmas"
+    }
+   ]
+  }
  ]
 }
