@@ -3462,7 +3462,15 @@
     "No skipping! Someone paid 50p to text in for this one.",
     "Hands off the remote. The good one might be on next.",
     "It's not Netflix. Sit down.",
-    "No pausing either. Hold it in until the adverts."
+    "No pausing either. Hold it in until the adverts.",
+    "That button does nothing. Neither does pressing it harder.",
+    "You skipped PE. You're not skipping this.",
+    "We saw that.",
+    "The remote has been told not to listen to you.",
+    "Nope.",
+    "If we let you skip, everyone will want to.",
+    "Patience. We used to wait a week for this one.",
+    "Press it again. See what happens. Nothing."
    ],
    "videos": [
     {
@@ -4731,12 +4739,308 @@
     "Wallet chains must be worn at all times.",
     "Your mum says turn it down. We say no.",
     "Nobody has ever looked cool air drumming. Carry on.",
-    "Text your vote in now. Or don't. It's 2026.",
     "If your jeans aren't wet to the knee, are they even baggy?",
     "Get off the phone, someone's trying to use the internet.",
     "This channel is not responsible for your fringe.",
     "It's not a phase.",
-    "Blowing on the remote won't make it skip."
+    "Blowing on the remote won't make it skip.",
+    "Homework can wait. This can't.",
+    "Somewhere, a sock is being used as a wristband.",
+    "Please don't jump off the sofa. You remember last time.",
+    "Your hoodie has thumb holes now. Well done.",
+    "We'd play your favourite, but you'd only show off.",
+    "You did not discover this band.",
+    "Yes, we've played this one before. It's a good one.",
+    "If you know all the words, prove it.",
+    "Everyone in this video is cold.",
+    "Remember when you wanted one eyebrow pierced?",
+    "There is always one with a skateboard he can't ride.",
+    "Sing the guitar solo. Go on. Nobody's looking.",
+    "Your tie looks great like that. Short and furious.",
+    "We put the loud ones on for the dog.",
+    "Who left the big light on?",
+    "Tea break soon. Whose turn is it?",
+    "This is what weekends are for.",
+    "Black goes with everything, mostly more black.",
+    "Headbanging: warm up first. You're not 16 any more.",
+    "Someone in this house knows every word. Watch them.",
+    "Stop texting. You've only got ten pence credit.",
+    "The video cost millions. They're stood in a warehouse.",
+    "It's raining in this one as well."
+   ],
+   "chat": [
+    "SK8R_84: play something heavier",
+    "XxGLOOMxX: my mum just walked in",
+    "BIGTEL: is this the football",
+    "emo_dave: this one got me through year 9",
+    "LOUDNESS: LOUDER",
+    "kev73: my dad was at this gig. so he says",
+    "PuNkPiXiE: who's got a spare pen",
+    "no1fan: FIRST",
+    "no1fan: oh, second",
+    "grebo_ste: anyone selling a bass, need money for a bass",
+    "TINA: is this live? am i on telly",
+    "moshpit_mo: i've lost a shoe",
+    "SK8R_84: heavier than that",
+    "quietkid: i like this one",
+    "angryneil: this was better on tape",
+    "bassface: turn the bass up",
+    "drummer4hire: no turn the drums up",
+    "singer_gaz: it's all about me really",
+    "cheeseonion: crisps?",
+    "XxGLOOMxX: she's gone. turn it back up",
+    "nanpat: hello dear how do i switch this off",
+    "latecomer: what did i miss",
+    "BIGTEL: still not the football",
+    "wobblychair: we formed a band. we have no songs",
+    "wobblychair: we split up. creative differences",
+    "lostremote: who is sat on it",
+    "moshpit_mo: found the shoe. not my shoe",
+    "emo_dave: *looks out of window*",
+    "teatime: chips are ready. bye",
+    "fringe_of_doom: can't see the telly, sounds good"
+   ],
+   "adverts": [
+    {
+     "art": "phone",
+     "tune": "chip",
+     "name": "Racket Tones",
+     "one": "The noise everyone on the bus hates.",
+     "two": "Now on your phone. Fourteen times a day.",
+     "small": "Text STOP to end. It won't end."
+    },
+    {
+     "art": "disc",
+     "tune": "metal",
+     "name": "Proper Angry 4",
+     "one": "Forty songs about not tidying your room.",
+     "two": "On two CDs and one MiniDisc nobody can play.",
+     "small": "Also on cassette for your uncle."
+    },
+    {
+     "art": "can",
+     "tune": "surf",
+     "name": "Kerblam Cola",
+     "one": "A whole week of Tuesdays in one can.",
+     "two": "Now in a brand new flavour. Blue.",
+     "small": "Blue is not a fruit."
+    },
+    {
+     "art": "screen",
+     "tune": "synth",
+     "name": "Dial Up Direct",
+     "one": "The whole internet. By Thursday.",
+     "two": "Free evenings, as long as nobody rings.",
+     "small": "Your nan has been trying to get through since March."
+    },
+    {
+     "art": "tub",
+     "tune": "surf",
+     "name": "Concrete Hair Gel",
+     "one": "A hold so strong it survives swimming.",
+     "two": "And football. And the bath. And June.",
+     "small": "Spikes may set off airport alarms."
+    },
+    {
+     "art": "jeans",
+     "tune": "metal",
+     "name": "Widebottom Jeans",
+     "one": "Room in here for you and two mates.",
+     "two": "Soaks up a full puddle in seconds.",
+     "small": "Do not wear on escalators."
+    },
+    {
+     "art": "burst",
+     "tune": "synth",
+     "name": "Sofa Shed",
+     "one": "Massive sale. Must end Monday!",
+     "two": "New massive sale. Starts Tuesday!",
+     "small": "Nobody has ever paid full price."
+    },
+    {
+     "art": "film",
+     "tune": "film",
+     "name": "The Sleepover 3",
+     "one": "One house. Five teenagers. No milk.",
+     "two": "This summer, somebody's mum comes home early.",
+     "small": "Rated E for eating all the crisps."
+    },
+    {
+     "art": "phone",
+     "tune": "chip",
+     "name": "The Brick 3",
+     "one": "Drop it. We feel sorry for your floor.",
+     "two": "Battery lasts until roughly 2009.",
+     "small": "Has one game. It's the snake one."
+    },
+    {
+     "art": "disc",
+     "tune": "synth",
+     "name": "Burn A Lot",
+     "one": "Copies a whole CD in just 74 minutes.",
+     "two": "Goes wrong at 73.",
+     "small": "Makes excellent coasters."
+    },
+    {
+     "art": "burst",
+     "tune": "surf",
+     "name": "Crisp Exchange",
+     "one": "Bring us your unwanted cheese and onion.",
+     "two": "Leave with somebody else's prawn cocktail.",
+     "small": "No multipacks. We've been hurt before."
+    },
+    {
+     "art": "tub",
+     "tune": "lift",
+     "name": "Spot Mover",
+     "one": "Got a big day tomorrow?",
+     "two": "Moves any spot to somewhere much worse.",
+     "small": "Nine out of ten chins disagreed."
+    },
+    {
+     "art": "can",
+     "tune": "metal",
+     "name": "Lad Fog Body Spray",
+     "one": "One quick spray is all you need.",
+     "two": "You used the whole can. We can all smell it.",
+     "small": "Changing rooms must be evacuated."
+    },
+    {
+     "art": "telly",
+     "tune": "lift",
+     "name": "Tape It Plus",
+     "one": "Set it for your favourite show at nine.",
+     "two": "Come home to three hours of snooker.",
+     "small": "Somebody has taped over the wedding."
+    },
+    {
+     "art": "phone",
+     "tune": "synth",
+     "name": "Love Percent",
+     "one": "Text your name and the name of your crush.",
+     "two": "Twelve per cent. Sorry, mate.",
+     "small": "Based on absolutely no science."
+    },
+    {
+     "art": "screen",
+     "tune": "chip",
+     "name": "My First Homepage",
+     "one": "Now with a visitor counter and a dancing baby.",
+     "two": "You are visitor number four. Three were you.",
+     "small": "Under construction since 1999."
+    },
+    {
+     "art": "burst",
+     "tune": "metal",
+     "name": "Fringe Benefits",
+     "one": "The hairdresser for people who feel things.",
+     "two": "See with one eye. Sulk with both.",
+     "small": "Ask about our lopsided discount."
+    },
+    {
+     "art": "disc",
+     "tune": "surf",
+     "name": "Guitar In A Day",
+     "one": "Learn one song. Play it badly.",
+     "two": "Then play it at every party, for ever.",
+     "small": "You know which song."
+    },
+    {
+     "art": "jeans",
+     "tune": "chip",
+     "name": "Chain Reaction",
+     "one": "Our longest wallet chain yet.",
+     "two": "Three metres. Please mind the car door.",
+     "small": "Wallet contains one bus ticket."
+    },
+    {
+     "art": "screen",
+     "tune": "lift",
+     "name": "Pocket Hamster",
+     "one": "Feed him. Love him. Take him to school.",
+     "two": "He passed away during double maths.",
+     "small": "Press all three buttons to forget."
+    },
+    {
+     "art": "box",
+     "tune": "synth",
+     "name": "Party In A Box",
+     "one": "Lava lamp. Inflatable chair. One sad balloon.",
+     "two": "Everything you need for a night to remember.",
+     "small": "Chair goes down at about half eight."
+    },
+    {
+     "art": "telly",
+     "tune": "film",
+     "name": "Big Telly",
+     "one": "It's 28 inches, and it weighs the same as a cow.",
+     "two": "It took four of us to get it upstairs.",
+     "small": "It lives there now."
+    },
+    {
+     "art": "box",
+     "tune": "chip",
+     "name": "Batteries Not Included",
+     "one": "You've opened it. You're thrilled. It's Christmas Day.",
+     "two": "The shops are shut.",
+     "small": "Tries to look sorry."
+    },
+    {
+     "art": "can",
+     "tune": "lift",
+     "name": "Squash",
+     "one": "Mum says it's exactly the same as the proper one.",
+     "two": "It is not the same as the proper one.",
+     "small": "One part squash, forty parts water."
+    },
+    {
+     "art": "film",
+     "tune": "film",
+     "name": "Return Of The Fax",
+     "one": "They said it was gone. They said it was over.",
+     "two": "This winter, it's out of paper.",
+     "small": "From the people who brought you Printer Jam."
+    },
+    {
+     "art": "box",
+     "tune": "surf",
+     "name": "Scart Lead Emporium",
+     "one": "Behind your telly, nobody can hear you scream.",
+     "two": "Wiggle it. No, the other one. Now hold it there.",
+     "small": "Picture may be entirely green."
+    },
+    {
+     "art": "tub",
+     "tune": "metal",
+     "name": "Black Nail Varnish",
+     "one": "Lasts four days. Or until assembly.",
+     "two": "Comes off at once when a teacher looks at you.",
+     "small": "Also gets on the carpet. Say nothing."
+    },
+    {
+     "art": "phone",
+     "tune": "lift",
+     "name": "Text Saver",
+     "one": "Y pay 4 vowels?",
+     "two": "Fit your whole breakup into one message.",
+     "small": "Messages over 160 letters count as a novel."
+    },
+    {
+     "art": "disc",
+     "tune": "chip",
+     "name": "Anti Skip Player",
+     "one": "Walk to school without missing a beat.",
+     "two": "As long as you walk like you're carrying soup.",
+     "small": "Headphones work in one ear only."
+    },
+    {
+     "art": "burst",
+     "tune": "film",
+     "name": "The Shoe Barn",
+     "one": "Skate shoes. Enormous skate shoes.",
+     "two": "You do not need to own a skateboard.",
+     "small": "Laces are for decoration."
+    }
    ]
   },
   {

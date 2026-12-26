@@ -223,8 +223,8 @@
   ],
   "watchlist": [],
   "app": {
-    "code": 17,
-    "name": "2.6",
-    "sha256": "c8558d6e9623182b1423ab2976b2b62163b6cc47d327ca469be07e0abc2f1e37"
+    "code": 18,
+    "name": "2.7",
+    "sha256": "f4bfb0a0a00ffe0543f069e228f746188a614a9b0cd2f15cade86558ad3724f5"
   }
 }
