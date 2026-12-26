@@ -5040,6 +5040,15 @@
      "one": "Skate shoes. Enormous skate shoes.",
      "two": "You do not need to own a skateboard.",
      "small": "Laces are for decoration."
+    },
+    {
+     "art": "cereal",
+     "tune": "synth",
+     "name": "Sugar Gravel",
+     "one": "Part of a balanced breakfast. The bad part.",
+     "two": "Free toy in every box! Your brother's already had it.",
+     "small": "Turns the milk a colour. Nobody knows which.",
+     "new": true
     }
    ]
   },
