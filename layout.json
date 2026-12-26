@@ -87,6 +87,15 @@
      ]
     },
     {
+     "name": "Spelunkr",
+     "note": "Retro TV",
+     "colour": "#2B5F5A",
+     "match": [
+      "spelunkr"
+     ],
+     "search": "Downloader"
+    },
+    {
      "name": "Pluto TV",
      "note": "Film channels",
      "colour": "#2C4A8A",
