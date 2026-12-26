@@ -1,217 +1,230 @@
 {
- "theme": {
-  "name": "christmas",
-  "until": "2027-01-06"
- },
- "themes": [
-  {
-   "name": "fireworks",
-   "from": "12-31",
-   "to": "01-01"
+  "theme": {
+    "name": "christmas",
+    "until": "2027-01-06"
   },
-  {
-   "name": "christmas",
-   "from": "12-01",
-   "to": "01-06"
-  },
-  {
-   "name": "valentines",
-   "from": "02-10",
-   "to": "02-14"
-  },
-  {
-   "name": "easter",
-   "from": "2027-03-26",
-   "to": "2027-03-29"
-  },
-  {
-   "name": "halloween",
-   "from": "10-24",
-   "to": "10-31"
-  },
-  {
-   "name": "fireworks",
-   "from": "11-03",
-   "to": "11-05"
+  "themes": [
+    {
+      "name": "fireworks",
+      "from": "12-31",
+      "to": "01-01"
+    },
+    {
+      "name": "christmas",
+      "from": "12-01",
+      "to": "01-06"
+    },
+    {
+      "name": "valentines",
+      "from": "02-10",
+      "to": "02-14"
+    },
+    {
+      "name": "easter",
+      "from": "2027-03-26",
+      "to": "2027-03-29"
+    },
+    {
+      "name": "halloween",
+      "from": "10-24",
+      "to": "10-31"
+    },
+    {
+      "name": "fireworks",
+      "from": "11-03",
+      "to": "11-05"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Subscriptions",
+      "apps": [
+        {
+          "name": "Prime Video",
+          "note": "Prime Video",
+          "colour": "#2A5C82",
+          "match": [
+            "prime video",
+            "amazon prime video"
+          ]
+        },
+        {
+          "name": "Netflix",
+          "note": "Netflix",
+          "colour": "#7D2430",
+          "match": [
+            "netflix"
+          ]
+        },
+        {
+          "name": "Disney+",
+          "note": "Disney+",
+          "colour": "#26396B",
+          "match": [
+            "disney+",
+            "disney plus"
+          ]
+        },
+        {
+          "name": "Crunchyroll",
+          "note": "Crunchyroll",
+          "colour": "#9A5A22",
+          "match": [
+            "crunchyroll"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Free films and TV",
+      "apps": [
+        {
+          "name": "Tubi",
+          "note": "Free films",
+          "colour": "#5B3A8C",
+          "match": [
+            "tubi"
+          ]
+        },
+        {
+          "name": "Spelunkr",
+          "note": "Retro TV",
+          "colour": "#2B5F5A",
+          "match": [
+            "spelunkr"
+          ],
+          "search": "Downloader"
+        },
+        {
+          "name": "Pluto TV",
+          "note": "Film channels",
+          "colour": "#2C4A8A",
+          "match": [
+            "pluto tv",
+            "pluto"
+          ]
+        },
+        {
+          "name": "Rakuten TV",
+          "note": "Free films",
+          "colour": "#8C2F39",
+          "match": [
+            "rakuten tv"
+          ]
+        },
+        {
+          "name": "Plex",
+          "note": "Free films",
+          "colour": "#8A6420",
+          "match": [
+            "plex"
+          ]
+        },
+        {
+          "name": "Channel 4",
+          "note": "Films and TV",
+          "colour": "#2F6B4F",
+          "match": [
+            "channel 4",
+            "all 4"
+          ]
+        },
+        {
+          "name": "ITVX",
+          "note": "Films and TV",
+          "colour": "#35617A",
+          "match": [
+            "itvx",
+            "itv hub"
+          ]
+        },
+        {
+          "name": "BBC iPlayer",
+          "note": "Needs a TV licence",
+          "colour": "#7A2E5D",
+          "match": [
+            "bbc iplayer"
+          ]
+        },
+        {
+          "name": "5",
+          "note": "Films and TV",
+          "colour": "#4A5560",
+          "match": [
+            "5",
+            "my5",
+            "channel 5"
+          ]
+        },
+        {
+          "name": "U",
+          "note": "Dave and more",
+          "colour": "#5A3F86",
+          "match": [
+            "u",
+            "uktv play",
+            "u: tv"
+          ],
+          "search": "UKTV Play"
+        }
+      ]
+    },
+    {
+      "title": "Anime",
+      "apps": [
+        {
+          "name": "Crunchyroll",
+          "note": "Subscribed",
+          "colour": "#9A5A22",
+          "match": [
+            "crunchyroll"
+          ]
+        },
+        {
+          "name": "Tubi",
+          "note": "Look in Anime",
+          "colour": "#5B3A8C",
+          "match": [
+            "tubi"
+          ]
+        },
+        {
+          "name": "Pluto TV",
+          "note": "Anime channels",
+          "colour": "#2C4A8A",
+          "match": [
+            "pluto tv",
+            "pluto"
+          ]
+        },
+        {
+          "name": "YouTube",
+          "note": "Free anime",
+          "colour": "#8C2F39",
+          "match": [
+            "youtube"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Games",
+      "apps": [
+        {
+          "name": "Steam Link",
+          "note": "Steam Deck",
+          "colour": "#27465E",
+          "match": [
+            "steam link"
+          ]
+        }
+      ]
+    }
+  ],
+  "watchlist": [],
+  "app": {
+    "code": 17,
+    "name": "2.6",
+    "sha256": "c8558d6e9623182b1423ab2976b2b62163b6cc47d327ca469be07e0abc2f1e37"
   }
- ],
- "rows": [
-  {
-   "title": "Subscriptions",
-   "apps": [
-    {
-     "name": "Prime Video",
-     "note": "Prime Video",
-     "colour": "#2A5C82",
-     "match": [
-      "prime video",
-      "amazon prime video"
-     ]
-    },
-    {
-     "name": "Netflix",
-     "note": "Netflix",
-     "colour": "#7D2430",
-     "match": [
-      "netflix"
-     ]
-    },
-    {
-     "name": "Disney+",
-     "note": "Disney+",
-     "colour": "#26396B",
-     "match": [
-      "disney+",
-      "disney plus"
-     ]
-    },
-    {
-     "name": "Crunchyroll",
-     "note": "Crunchyroll",
-     "colour": "#9A5A22",
-     "match": [
-      "crunchyroll"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Free films and TV",
-   "apps": [
-    {
-     "name": "Tubi",
-     "note": "Free films",
-     "colour": "#5B3A8C",
-     "match": [
-      "tubi"
-     ]
-    },
-    {
-     "name": "Spelunkr",
-     "note": "Retro TV",
-     "colour": "#2B5F5A",
-     "match": [
-      "spelunkr"
-     ],
-     "search": "Downloader"
-    },
-    {
-     "name": "Pluto TV",
-     "note": "Film channels",
-     "colour": "#2C4A8A",
-     "match": [
-      "pluto tv",
-      "pluto"
-     ]
-    },
-    {
-     "name": "Rakuten TV",
-     "note": "Free films",
-     "colour": "#8C2F39",
-     "match": [
-      "rakuten tv"
-     ]
-    },
-    {
-     "name": "Plex",
-     "note": "Free films",
-     "colour": "#8A6420",
-     "match": [
-      "plex"
-     ]
-    },
-    {
-     "name": "Channel 4",
-     "note": "Films and TV",
-     "colour": "#2F6B4F",
-     "match": [
-      "channel 4",
-      "all 4"
-     ]
-    },
-    {
-     "name": "ITVX",
-     "note": "Films and TV",
-     "colour": "#35617A",
-     "match": [
-      "itvx",
-      "itv hub"
-     ]
-    },
-    {
-     "name": "BBC iPlayer",
-     "note": "Needs a TV licence",
-     "colour": "#7A2E5D",
-     "match": [
-      "bbc iplayer"
-     ]
-    },
-    {
-     "name": "5",
-     "note": "Films and TV",
-     "colour": "#4A5560",
-     "match": [
-      "5",
-      "my5",
-      "channel 5"
-     ]
-    },
-    {
-     "name": "U",
-     "note": "Dave and more",
-     "colour": "#5A3F86",
-     "match": [
-      "u",
-      "uktv play",
-      "u: tv"
-     ],
-     "search": "UKTV Play"
-    }
-   ]
-  },
-  {
-   "title": "Anime",
-   "apps": [
-    {
-     "name": "Crunchyroll",
-     "note": "Subscribed",
-     "colour": "#9A5A22",
-     "match": [
-      "crunchyroll"
-     ]
-    },
-    {
-     "name": "Tubi",
-     "note": "Look in Anime",
-     "colour": "#5B3A8C",
-     "match": [
-      "tubi"
-     ]
-    },
-    {
-     "name": "Pluto TV",
-     "note": "Anime channels",
-     "colour": "#2C4A8A",
-     "match": [
-      "pluto tv",
-      "pluto"
-     ]
-    },
-    {
-     "name": "YouTube",
-     "note": "Free anime",
-     "colour": "#8C2F39",
-     "match": [
-      "youtube"
-     ]
-    }
-   ]
-  }
- ],
- "watchlist": [],
- "app": {
-  "code": 16,
-  "name": "2.5",
-  "sha256": "0b2e90a6d97bd8f0bf47dfe3cddd2485c55e1611b07cd4599bbb45f8f5a1d133"
- }
 }
